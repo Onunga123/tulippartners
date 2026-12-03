@@ -1,1 +1,49 @@
 @import "tailwindcss";
+
+@theme {
+  /* Brand palette - semantic, minimalist, compliance-first tone */
+  --color-brand-50: #F0F7F4;
+  --color-brand-100: #DCEEE4;
+  --color-brand-500: #1E7A55;
+  --color-brand-600: #16603F;
+  --color-brand-700: #0F4530;
+  --color-brand-900: #0A2E21;
+
+  --color-neutral-50: #FAFAF9;
+  --color-neutral-100: #F2F2F0;
+  --color-neutral-300: #D6D6D3;
+  --color-neutral-600: #555552;
+  --color-neutral-900: #1A1A18;
+
+  --color-accent-amber: #C77D1E;
+
+  --color-success: #1E7A55;
+  --color-error: #B3261E;
+
+  /* Type scale */
+  --text-display: 2.5rem;
+  --text-h2: 2rem;
+  --text-h3: 1.5rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-eyebrow: 0.75rem;
+
+  /* Spacing rhythm */
+  --spacing-section: 5rem;
+  --spacing-section-sm: 3rem;
+  --spacing-gutter: 1.25rem;
+
+  /* Max widths */
+  --container-content: 72rem;
+  --container-prose: 42rem;
+  --container-form: 34rem;
+
+  /* Radius and shadow */
+  --radius-DEFAULT: 0.5rem;
+  --radius-lg: 0.75rem;
+  --shadow-card: 0 1px 3px rgba(26,26,24,0.08);
+}
+
+:root {
+  color-scheme: light;
+}
