@@ -1,10 +1,11 @@
-﻿// components/Footer.tsx
-// Footer per Build Spec §3: 4 columns + bottom bar, NAP per Addendum §8.
+// components/Footer.tsx
+// Footer per Build Spec Section 3: 4 columns + bottom bar, NAP per Addendum Section 8.
 
 import Link from "next/link";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@tulippartners.co.ke";
+const CONTACT_EMAIL =
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@tulippartners.co.ke";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -12,13 +13,13 @@ export default function Footer() {
   return (
     <footer className="bg-neutral-100 border-t border-neutral-300">
       <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 min-w-0">
           {/* Column 1 - Brand */}
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 min-w-0">
             <span className="text-h3 font-bold text-neutral-900">Tulip Partners</span>
             <p className="text-small text-neutral-600">
-              We turn AI ambition into working systems — strategy, skills, implementation
-              and governance for Kenyan organisations.
+              We turn AI ambition into working systems — strategy, skills,
+              implementation and governance for Kenyan organisations.
             </p>
             <address className="not-italic text-small text-neutral-600 flex flex-col gap-1">
               <span>Brookside Drive, Westlands, Nairobi, Kenya</span>
@@ -40,28 +41,40 @@ export default function Footer() {
           </div>
 
           {/* Column 2 - Services */}
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 min-w-0">
             <span className="text-small font-semibold text-neutral-900 uppercase tracking-wide">
               Services
             </span>
             <nav className="flex flex-col gap-2">
-              <Link href="/services/ai-strategy" className="text-small text-neutral-600 hover:text-brand-600">
-                AI Strategy & Roadmapping
+              <Link
+                href="/services/ai-strategy"
+                className="text-small text-neutral-600 hover:text-brand-600"
+              >
+                AI Strategy &amp; Roadmapping
               </Link>
-              <Link href="/services/ai-training" className="text-small text-neutral-600 hover:text-brand-600">
+              <Link
+                href="/services/ai-training"
+                className="text-small text-neutral-600 hover:text-brand-600"
+              >
                 Corporate AI Training
               </Link>
-              <Link href="/services/ai-implementation" className="text-small text-neutral-600 hover:text-brand-600">
+              <Link
+                href="/services/ai-implementation"
+                className="text-small text-neutral-600 hover:text-brand-600"
+              >
                 AI Implementation
               </Link>
-              <Link href="/services/ai-governance" className="text-small text-neutral-600 hover:text-brand-600">
-                AI Governance & Compliance
+              <Link
+                href="/services/ai-governance"
+                className="text-small text-neutral-600 hover:text-brand-600"
+              >
+                AI Governance &amp; Compliance
               </Link>
             </nav>
           </div>
 
           {/* Column 3 - Company */}
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 min-w-0">
             <span className="text-small font-semibold text-neutral-900 uppercase tracking-wide">
               Company
             </span>
@@ -75,7 +88,7 @@ export default function Footer() {
           </div>
 
           {/* Column 4 - Get Started */}
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 min-w-0">
             <span className="text-small font-semibold text-neutral-900 uppercase tracking-wide">
               Get Started
             </span>
@@ -84,7 +97,7 @@ export default function Footer() {
                 Book a Free Briefing
               </Link>
               <Link href="/workshops" className="text-small text-neutral-600 hover:text-brand-600">
-                Workshops & Sessions
+                Workshops &amp; Sessions
               </Link>
               <Link href="/ai-readiness-assessment" className="text-small text-neutral-600 hover:text-brand-600">
                 AI Readiness Assessment
@@ -96,7 +109,9 @@ export default function Footer() {
         <div className="mt-section-sm pt-6 border-t border-neutral-300 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-small text-neutral-600">
             © {year} Tulip Partners Limited ·{" "}
-            <Link href="/legal/privacy-policy" className="hover:text-brand-600">Privacy Policy</Link>
+            <Link href="/legal/privacy-policy" className="hover:text-brand-600">
+              Privacy Policy
+            </Link>
             {" · "}
             <Link href="/legal/terms" className="hover:text-brand-600">Terms</Link>
           </p>
