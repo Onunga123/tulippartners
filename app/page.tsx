@@ -1,169 +1,91 @@
 ﻿// app/page.tsx
-// TEMPORARY: Module 2 integration test page. Replaced in Module 3.
-import CTASection from "@/components/CTASection";
+// Home page per Build Spec §4.1. Layout already provides <main id="main-content">,
+// so this page uses a <div> root (no nested <main>).
+// Page metadata and the home schema graph are applied in Module 10.
+
+import Hero from "@/components/Hero";
+import LogoStrip, { type Logo } from "@/components/LogoStrip";
 import ServiceCard from "@/components/ServiceCard";
 import ProcessSteps from "@/components/ProcessSteps";
-import DeliverablesList from "@/components/DeliverablesList";
-import FAQAccordion from "@/components/FAQAccordion";
-import TestimonialCard from "@/components/TestimonialCard";
-import LogoStrip from "@/components/LogoStrip";
 import StatBlock from "@/components/StatBlock";
-import CaseStudyCard from "@/components/CaseStudyCard";
-import PostCard from "@/components/PostCard";
-import IndustryCard from "@/components/IndustryCard";
-import TeamMemberCard from "@/components/TeamMemberCard";
-import ContactForm from "@/components/ContactForm";
+import PrimaryCTA from "@/components/PrimaryCTA";
+import CTASection from "@/components/CTASection";
 
-const PLACEHOLDER_LOGO =
-  "data:image/svg+xml," +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="48"><rect width="120" height="48" fill="#D6D6D3"/></svg>',
-  );
-
-const LOGOS = [
-  { name: "Placeholder Client One", src: PLACEHOLDER_LOGO },
-  { name: "Placeholder Client Two", src: PLACEHOLDER_LOGO },
-  { name: "Placeholder Client Three", src: PLACEHOLDER_LOGO },
-];
-
-function Caption({ children }: { children: string }) {
-  return (
-    <p className="max-w-content mx-auto px-gutter pt-section-sm text-small font-semibold text-brand-600">
-      TEST: {children}
-    </p>
-  );
-}
+// Empty until 3+ real client/partner logos exist; LogoStrip renders nothing below 3.
+const LOGOS: Logo[] = [];
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-neutral-50">
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <h1 className="text-display font-semibold text-neutral-900">
-          Module 2 component test page (temporary)
-        </h1>
-      </div>
+    <div className="bg-neutral-50">
+      <Hero />
 
-      <Caption>ServiceCard x2: first has an icon, second does not</Caption>
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <div className="grid gap-6 sm:grid-cols-2">
-          <ServiceCard
-            title="A board-ready AI strategy"
-            description="Decide where AI genuinely pays off, with a prioritised roadmap and ROI."
-            href="/services/ai-strategy"
-            serviceName="ai-strategy"
-            icon={<span>1</span>}
-          />
-          <ServiceCard
-            title="Teams trained on your own work"
-            description="Role-based training built on your documents, tools and cases."
-            href="/services/ai-training"
-            serviceName="ai-training"
-          />
-        </div>
-      </div>
-
-      <Caption>ProcessSteps: 4 numbered steps</Caption>
-      <ProcessSteps />
-
-      <Caption>DeliverablesList: checkmark list</Caption>
-      <DeliverablesList
-        items={[
-          "Internal AI use policy",
-          "Data-protection alignment review",
-          "AI risk register",
-          "Board briefing pack",
-        ]}
-      />
-
-      <Caption>FAQAccordion: 6 closed items from faqs.json (ai-governance)</Caption>
-      <FAQAccordion pageKey="ai-governance" />
-
-      <Caption>TestimonialCard: no photo, so initials avatar</Caption>
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <div className="max-w-prose">
-          <TestimonialCard
-            quote="Placeholder testimonial text for layout verification only."
-            name="Jane Placeholder"
-            title="Programme Director"
-            organisation="Placeholder NGO"
-          />
-        </div>
-      </div>
-
-      <Caption>LogoStrip with 3 logos: should render</Caption>
       <LogoStrip logos={LOGOS} />
 
-      <Caption>LogoStrip with 2 logos: must render NOTHING below this line</Caption>
-      <LogoStrip logos={LOGOS.slice(0, 2)} />
+      <section className="w-full">
+        <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
+          <h2 className="text-h2 font-semibold text-neutral-900">
+            Four ways we help
+          </h2>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <ServiceCard
+              title="Know where AI pays off"
+              description="A prioritised roadmap with ROI, so you invest in the right things first."
+              href="/services/ai-strategy"
+              serviceName="ai-strategy"
+            />
+            <ServiceCard
+              title="Teams that use AI on real work"
+              description="Role-based training built on your own documents, tools and cases."
+              href="/services/ai-training"
+              serviceName="ai-training"
+            />
+            <ServiceCard
+              title="AI built into your workflows"
+              description="Automations, internal assistants and integrations that run in production."
+              href="/services/ai-implementation"
+              serviceName="ai-implementation"
+            />
+            <ServiceCard
+              title="Responsible AI you can defend"
+              description="Internal policy, ODPC alignment and risk controls for your board."
+              href="/services/ai-governance"
+              serviceName="ai-governance"
+            />
+          </div>
+        </div>
+      </section>
 
-      <Caption>StatBlock: default variant, then metrics variant</Caption>
-      <StatBlock
-        stats={[
-          { value: "Board-ready AI strategy", label: "Strategy" },
-          { value: "Team trained on your documents", label: "Training" },
-          { value: "Signed-off policy in 2 weeks", label: "Governance" },
-        ]}
-      />
+      <ProcessSteps />
+
       <StatBlock
         variant="metrics"
+        heading="What you walk away with"
         stats={[
-          { value: "120", label: "Hours saved" },
-          { value: "40%", label: "Cost reduced" },
-          { value: "85", label: "People trained" },
+          { value: "Board-ready AI strategy", label: "Strategy" },
+          { value: "Team trained on your own documents", label: "Training" },
+          { value: "Signed-off AI policy in 2 weeks", label: "Governance" },
         ]}
       />
 
-      <Caption>CaseStudyCard, PostCard, IndustryCard</Caption>
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <div className="grid gap-6 sm:grid-cols-3">
-          <CaseStudyCard
-            sector="NGO"
-            headline="Reporting time cut for a Nairobi-based NGO"
-            metric={{ value: "120 hrs", label: "saved per quarter" }}
-            href="/case-studies/placeholder"
-          />
-          <PostCard
-            title="How Kenyan organisations can adopt AI safely"
-            tag="Governance"
-            readTime="6 min read"
-            href="/insights/placeholder"
-          />
-          <IndustryCard
-            name="NGOs and Development"
-            description="AI for M and E, donor compliance and small teams."
-            href="/industries/ngos-development"
+      <section className="w-full bg-brand-50">
+        <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col items-center gap-4 text-center">
+          <h2 className="text-h2 font-semibold text-neutral-900">
+            How AI-ready is your organisation?
+          </h2>
+          <p className="max-w-prose text-small text-neutral-600">
+            Score yourself in 3 minutes across tools, policy, data privacy and
+            workflows. No email required to see your result.
+          </p>
+          <PrimaryCTA
+            label="Take the 3-Minute Readiness Check"
+            href="/ai-readiness-assessment"
+            ctaLocation="readiness_banner"
+            variant="secondary"
           />
         </div>
-      </div>
+      </section>
 
-      <Caption>TeamMemberCard: default, then compact</Caption>
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <div className="grid gap-6 sm:grid-cols-2">
-          <TeamMemberCard
-            name="Alex Placeholder"
-            role="Founder and Principal"
-            bio="Placeholder biography text for layout verification only."
-            credentials={["Placeholder Certification A", "Placeholder Certification B"]}
-            linkedinUrl="https://www.linkedin.com/"
-          />
-          <TeamMemberCard
-            variant="compact"
-            name="Sam Placeholder"
-            role="Advisory Board"
-            bio="Placeholder advisory biography."
-            credentials={["Placeholder Credential"]}
-            linkedinUrl="https://www.linkedin.com/"
-          />
-        </div>
-      </div>
-
-      <Caption>ContactForm: validation, failure states, honeypot</Caption>
-      <div className="max-w-content mx-auto px-gutter py-section-sm">
-        <ContactForm />
-      </div>
-
-      <Caption>CTASection</Caption>
-      <CTASection />
-    </main>
+      <CTASection showWhatsApp secondary={null} />
+    </div>
   );
 }

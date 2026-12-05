@@ -1,6 +1,7 @@
 ﻿// components/CTASection.tsx
 // Reusable bottom-of-page CTA section per Build Spec §6 and PRD §7.
 // One page = one primary CTA; secondary CTA is always a lighter-weight text link.
+// Optional WhatsApp link (showWhatsApp) per Build Spec §4.1 / §6; off by default.
 
 "use client";
 
@@ -13,6 +14,7 @@ interface CTASectionProps {
   primaryLabel?: string;
   primaryHref?: string;
   secondary?: { label: string; href: string } | null;
+  showWhatsApp?: boolean;
 }
 
 export default function CTASection({
@@ -24,12 +26,19 @@ export default function CTASection({
     label: "Try the 3-minute AI readiness assessment",
     href: "/ai-readiness-assessment",
   },
+  showWhatsApp = false,
 }: CTASectionProps) {
+  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
+
   const handleSecondaryClick = () => {
     track(ANALYTICS_EVENTS.CTA_CLICK, {
       cta_location: "cta_section_secondary",
       cta_label: secondary?.label,
     });
+  };
+
+  const handleWhatsAppClick = () => {
+    track(ANALYTICS_EVENTS.WHATSAPP_CLICK, { cta_location: "cta_section" });
   };
 
   return (
@@ -55,6 +64,18 @@ export default function CTASection({
             </a>
           )}
         </div>
+        {showWhatsApp && whatsappNumber && (
+          <a
+            href={`https://wa.me/${whatsappNumber}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleWhatsAppClick}
+            className="inline-flex min-h-[44px] items-center text-small font-semibold text-brand-600 hover:text-brand-700"
+          >
+            Or message us on WhatsApp: +{whatsappNumber}
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        )}
       </div>
     </section>
   );
