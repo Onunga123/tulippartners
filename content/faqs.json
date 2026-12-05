@@ -1,0 +1,34 @@
+{
+  "ai-strategy": [
+    { "question": "What does an AI strategy cost?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How long does it take?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What do we get at the end, exactly?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "We already use ChatGPT - do we still need this?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Do you recommend specific vendors?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How does this pair with governance?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ],
+  "ai-training": [
+    { "question": "What does training cost per person?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What are the team size minimums?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How long does training take?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What tools do you cover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Do participants need accounts or paid subscriptions?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What happens after training - how does it stick?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ],
+  "ai-implementation": [
+    { "question": "Is our data safe?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Will it work with our existing tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What does a pilot cost?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How long until we see ROI?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What if it doesn't work for our workflow?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Who maintains it after handover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ],
+  "ai-governance": [
+    { "question": "Is it legal for staff to use ChatGPT with client data?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What does the ODPC require of organisations using AI?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How long to a signed-off policy?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Does this cover our website and analytics tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What if a breach happens after?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Do small organisations really need this?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ]
+}
