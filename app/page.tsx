@@ -1,9 +1,12 @@
-﻿export default function HomePage() {
+﻿import CTASection from "@/components/CTASection";
+
+export default function HomePage() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-neutral-50">
-      <h1 className="text-display font-semibold text-neutral-900">
-        Tulip Partners Limited — build in progress
-      </h1>
+    <main className="min-h-screen bg-neutral-50">
+      <div className="py-16 text-center text-neutral-900">
+        Placeholder page body
+      </div>
+      <CTASection />
     </main>
   );
 }
