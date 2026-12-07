@@ -58,19 +58,36 @@ export function faqSchema(faqs: { question: string; answer: string }[]) {
   };
 }
 
-/** Service schema for the four service pages. */
+/**
+ * Service schema for the four service pages (Addendum §1): provider -> #org,
+ * areaServed Kenya, serviceType, and hasOfferCatalog listing the deliverables.
+ * The @id lets other pages (e.g. the home ItemList) reference this node.
+ */
 export function serviceNode(params: {
   name: string;
   description: string;
   path: string;
+  serviceType: string;
+  deliverables: string[];
 }) {
+  const url = `${SITE_URL}${params.path}`;
   return {
     "@type": "Service",
+    "@id": `${url}#service`,
     name: params.name,
     description: params.description,
-    url: `${SITE_URL}${params.path}`,
+    url,
+    serviceType: params.serviceType,
     provider: orgRef(),
     areaServed: "Kenya",
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: `${params.name} deliverables`,
+      itemListElement: params.deliverables.map((deliverable) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: deliverable },
+      })),
+    },
   };
 }
 

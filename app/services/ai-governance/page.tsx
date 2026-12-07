@@ -1,0 +1,140 @@
+﻿// app/services/ai-governance/page.tsx
+// AI Governance service page per Build Spec §4.6 and PRD Appendix B §4.
+// One JSON-LD graph (Service + FAQPage + BreadcrumbList) per Addendum §1.
+// Uses the default firm-wide ProcessSteps: Appendix B gives no governance-specific steps.
+// Proof section (testimonial / case study) is added once real content exists (B2).
+
+import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import Hero from "@/components/Hero";
+import DeliverablesList from "@/components/DeliverablesList";
+import SectionHeading from "@/components/SectionHeading";
+import ProcessSteps from "@/components/ProcessSteps";
+import FAQAccordion, { getFaqs } from "@/components/FAQAccordion";
+import CTASection from "@/components/CTASection";
+import { buildMetadata } from "@/lib/seo";
+import {
+  breadcrumb,
+  buildSchemaGraph,
+  faqSchema,
+  serviceNode,
+} from "@/lib/schema";
+
+const PATH = "/services/ai-governance";
+const DESCRIPTION =
+  "Internal AI policies, ODPC data-protection alignment and risk controls for responsible AI use. Board-ready in 2 weeks. Book a briefing.";
+
+export const metadata = buildMetadata({
+  title: "AI Governance & Compliance Consulting in Kenya",
+  description: DESCRIPTION,
+  path: PATH,
+});
+
+const BREADCRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Services", path: "/services" },
+  { name: "AI Governance", path: PATH },
+];
+
+const DELIVERABLES = [
+  "Internal AI use policy (staff-facing, in plain language)",
+  "Data-protection alignment review (Kenya DPA and ODPC)",
+  "AI risk register, use case by use case",
+  "Board and executive briefing pack",
+  "Rollout: staff communication and acknowledgment workflow",
+];
+
+const WHY_NOW = [
+  "Unmonitored staff AI use is a data-protection exposure.",
+  "Clients and donors increasingly ask for AI policies.",
+  "Governance is cheaper than incident response.",
+];
+
+const AUDIENCE = [
+  "Boards & executives",
+  "Compliance and data-protection leads",
+  "NGO leadership (donor compliance)",
+  "HR",
+];
+
+export default function AIGovernancePage() {
+  const schema = buildSchemaGraph([
+    serviceNode({
+      name: "AI Governance & Compliance",
+      description: DESCRIPTION,
+      path: PATH,
+      serviceType: "AI governance and compliance consulting",
+      deliverables: DELIVERABLES,
+    }),
+    faqSchema(getFaqs("ai-governance")),
+    breadcrumb(BREADCRUMBS),
+  ]);
+
+  return (
+    <div className="bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+
+      <div className="max-w-content mx-auto px-gutter pt-6">
+        <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
+      </div>
+
+      <Hero
+        heading="AI governance & compliance consulting in Kenya"
+        subheading="Your staff are already using AI. The question isn't whether — it's whether anyone's governing it. We write the policy, align you with the ODPC, and give your board a defensible position."
+        trustLine=""
+      />
+
+      <DeliverablesList items={DELIVERABLES} />
+
+      <section className="w-full">
+        <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
+          <SectionHeading heading="Why now" />
+          <ul className="max-w-prose list-disc space-y-2 pl-5 text-body text-neutral-900">
+            {WHY_NOW.map((reason) => (
+              <li key={reason}>{reason}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="w-full">
+        <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
+          <SectionHeading heading="Who it's for" />
+          <ul className="flex flex-wrap gap-3">
+            {AUDIENCE.map((person) => (
+              <li
+                key={person}
+                className="rounded-lg bg-brand-50 px-3 py-1 text-small font-semibold text-brand-700"
+              >
+                {person}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <ProcessSteps heading="How it works" />
+
+      <section className="w-full">
+        <div className="max-w-content mx-auto px-gutter pb-section-sm">
+          <p className="max-w-prose text-body text-neutral-900">
+            Building a strategy? Governance belongs in it.{" "}
+            <Link
+              href="/services/ai-strategy"
+              className="font-semibold text-brand-600 hover:text-brand-700"
+            >
+              See AI strategy &rarr;
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <FAQAccordion pageKey="ai-governance" />
+
+      <CTASection />
+    </div>
+  );
+}
