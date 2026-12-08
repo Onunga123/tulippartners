@@ -1,0 +1,53 @@
+{
+  "_note": "Single source for /workshops cards, ?session= values and Cal.com mapping. Audience and deliverable copy is DRAFT pending B7 sign-off. Internal key readiness-sprint maps to Cal.com slug readiness-policy-sprint (they differ on purpose). custom has no Cal.com event and falls back to the default briefing.",
+  "sessions": [
+    {
+      "key": "executive-briefing",
+      "name": "Executive Briefing",
+      "duration": "90 minutes",
+      "audience": "Executives and senior leaders deciding where AI fits in their organisation.",
+      "deliverable": "A clear view of your AI opportunities and risks, and a recommended next step.",
+      "priceLabel": "Free",
+      "priceNote": null,
+      "scopingNote": null,
+      "ctaLabel": "Book this briefing",
+      "calSlug": "executive-briefing"
+    },
+    {
+      "key": "team-workshop",
+      "name": "1-Day Team Workshop",
+      "duration": "1 day",
+      "audience": "Teams of up to 15 people who need a shared, practical understanding of AI.",
+      "deliverable": "A hands-on day of practical AI skills for your team, tailored to your organisation.",
+      "priceLabel": "KSh 75,000",
+      "priceNote": "Flat fee per company (up to 15 people), not per person",
+      "scopingNote": "Final pricing confirmed after a short scoping call",
+      "ctaLabel": "Book this session",
+      "calSlug": "team-workshop"
+    },
+    {
+      "key": "readiness-sprint",
+      "name": "2-Week Readiness & Policy Sprint",
+      "duration": "2 weeks (booking is a 60-minute kickoff call)",
+      "audience": "Organisations preparing to adopt AI responsibly.",
+      "deliverable": "An AI readiness assessment and a draft AI policy for your organisation.",
+      "priceLabel": "KSh 135,000",
+      "priceNote": "Flat fee per company, not per person",
+      "scopingNote": "Final pricing confirmed after a short scoping call",
+      "ctaLabel": "Book the kickoff call",
+      "calSlug": "readiness-policy-sprint"
+    },
+    {
+      "key": "custom",
+      "name": "Custom session",
+      "duration": "To be agreed",
+      "audience": "Organisations with a specific need that the fixed sessions don't cover.",
+      "deliverable": "Scoped with you after an initial conversation.",
+      "priceLabel": null,
+      "priceNote": null,
+      "scopingNote": null,
+      "ctaLabel": "Request a custom session",
+      "calSlug": null
+    }
+  ]
+}

@@ -30,5 +30,11 @@
     { "question": "Does this cover our website and analytics tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "What if a breach happens after?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "Do small organisations really need this?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ],
+  "workshops": [
+    { "question": "How are session dates set?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Where do sessions take place?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What is the minimum number of participants?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "How does payment work?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
   ]
 }
