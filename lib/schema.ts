@@ -1,4 +1,4 @@
-﻿// lib/schema.ts
+// lib/schema.ts
 // JSON-LD schema builder per Addendum §1 and PRD §7 (new implementation details, item 2).
 // Single Organization node (@id: #org) referenced everywhere else — never duplicated.
 
@@ -95,6 +95,30 @@ export function serviceNode(params: {
  * Wraps one or more schema nodes into a single JSON-LD graph array.
  * Every page should emit exactly one <script type="application/ld+json"> using this.
  */
+export function webApplicationNode(params: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const url = `${SITE_URL}${params.path}`;
+  return {
+    "@type": "WebApplication",
+    "@id": `${url}#webapp`,
+    name: params.name,
+    description: params.description,
+    url,
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Any",
+    inLanguage: "en",
+    isAccessibleForFree: true,
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "KES",
+    },
+    provider: orgRef(),
+  };
+}
 export function buildSchemaGraph(nodes: object[]) {
   return {
     "@context": "https://schema.org",
