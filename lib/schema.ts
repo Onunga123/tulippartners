@@ -119,6 +119,43 @@ export function webApplicationNode(params: {
     provider: orgRef(),
   };
 }
+export function personNode(params: {
+  slug: string;
+  name: string;
+  jobTitle: string;
+  description: string;
+  linkedin: string;
+  photo?: string | null;
+}) {
+  const url = `${SITE_URL}/team#${params.slug}`;
+  return {
+    "@type": "Person",
+    "@id": url,
+    name: params.name,
+    jobTitle: params.jobTitle,
+    description: params.description,
+    url,
+    sameAs: [params.linkedin],
+    worksFor: orgRef(),
+    ...(params.photo ? { image: `${SITE_URL}${params.photo}` } : {}),
+  };
+}
+
+export function aboutPageNode(params: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const url = `${SITE_URL}${params.path}`;
+  return {
+    "@type": "AboutPage",
+    "@id": `${url}#aboutpage`,
+    name: params.name,
+    description: params.description,
+    url,
+    about: orgRef(),
+  };
+}
 export function buildSchemaGraph(nodes: object[]) {
   return {
     "@context": "https://schema.org",

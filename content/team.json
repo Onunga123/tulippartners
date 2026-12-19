@@ -1,0 +1,23 @@
+{
+  "_note": "Team content supplied by the owner (card and bio text for both members), shorter than the original Module 7 spec. photo: null means the grayscale silhouette is shown. When a photo is added, set photo to a path under /public.",
+  "members": [
+    {
+      "slug": "jeremiah-onunga",
+      "name": "Jeremiah Onunga",
+      "role": "Founder & CEO",
+      "photo": null,
+      "card": "Leads firm strategy, institutional partnerships and executive AI advisory at Tulip Partners. With a background in Information Technology, machine learning and data-driven decision-support systems, he helps organisations across Africa adopt practical, evidence-based AI solutions tailored to local operational realities.",
+      "bio": "Jeremiah leads strategy, research partnerships and executive advisory at Tulip Partners. With a background in Information Technology, he brings practical experience in Python-based machine learning (including Random Forest approaches), climate-data analysis using datasets such as CHIRPS and ERA5, and decision-support applications. He brings a deep understanding of the African context and a practical, problem-solving approach to the firm's AI training, consulting and implementation work.",
+      "linkedin": "https://www.linkedin.com/in/jeremiah-onunga-ph-d-9ab36521/"
+    },
+    {
+      "slug": "christopher-onunga",
+      "name": "Christopher Onunga",
+      "role": "Co-Founder & Principal AI Consultant",
+      "photo": null,
+      "card": "Leads corporate AI training, workflow automation and practical AI adoption for organisations across East Africa. Through hands-on workshops using tools like ChatGPT, Claude, Gemini and Perplexity, he equips leadership and operational teams to eliminate repetitive tasks, cut operational friction and deploy safe, high-ROI AI workflows.",
+      "bio": "Leads corporate AI training, workflow automation and practical AI adoption for organisations across East Africa. Through hands-on workshops using tools like ChatGPT, Claude, Gemini and Perplexity, he equips leadership and operational teams to eliminate repetitive tasks, cut operational friction and deploy safe, high-ROI AI workflows.",
+      "linkedin": "https://www.linkedin.com/in/christopher-onunga-3a212b226/"
+    }
+  ]
+}

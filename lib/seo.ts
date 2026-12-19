@@ -1,4 +1,4 @@
-﻿// lib/seo.ts
+// lib/seo.ts
 // Metadata helper per PRD §7 (new implementation details, item 1).
 // Enforces consistent title pattern and OG/Twitter card generation across all pages.
 
@@ -13,6 +13,10 @@ interface BuildMetadataParams {
   description: string;
   path: string;
   image?: string;
+  /** Use the title exactly as given, without the site name suffix. */
+  exactTitle?: boolean;
+  /** Ask search engines not to index or follow this page. */
+  noindex?: boolean;
 }
 
 /**
@@ -25,14 +29,17 @@ export function buildMetadata({
   description,
   path,
   image,
+  exactTitle = false,
+  noindex = false,
 }: BuildMetadataParams): Metadata {
-  const fullTitle = `${title} | ${SITE_NAME}`;
+  const fullTitle = exactTitle ? title : `${title} | ${SITE_NAME}`;
   const url = `${SITE_URL}${path}`;
   const ogImage = image || DEFAULT_OG_IMAGE;
 
   return {
     title: fullTitle,
     description,
+    ...(noindex ? { robots: { index: false, follow: false } } : {}),
     alternates: {
       canonical: url,
     },
