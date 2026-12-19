@@ -156,6 +156,29 @@ export function aboutPageNode(params: {
     about: orgRef(),
   };
 }
+export function articleNode(params: {
+  type: "Article" | "BlogPosting";
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  image?: string;
+}) {
+  const url = `${SITE_URL}${params.path}`;
+  return {
+    "@type": params.type,
+    "@id": `${url}#article`,
+    headline: params.headline,
+    description: params.description,
+    url,
+    mainEntityOfPage: url,
+    datePublished: params.datePublished,
+    dateModified: params.datePublished,
+    author: orgRef(),
+    publisher: orgRef(),
+    ...(params.image ? { image: [params.image] } : {}),
+  };
+}
 export function buildSchemaGraph(nodes: object[]) {
   return {
     "@context": "https://schema.org",
