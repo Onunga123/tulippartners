@@ -36,12 +36,12 @@ export default function TermsPage() {
       <p>
         You can use the site to book a free executive briefing or to ask about
         workshops and other sessions. A booking or an enquiry is not a
-        contract for paid work. Paid work is agreed in writing. Where the
-        site shows a fixed price, that is the approved price for the stated
-        scope. Prices described as from, or starting from, are starting
-        prices and depend on scope. Custom engagements may require a written
-        quotation. Hosting, AI API consumption and third-party subscriptions
-        are charged separately where the relevant service says so.
+        contract for paid work. Paid work is agreed in writing. Published fixed
+        prices apply as stated. Prices described as &quot;from&quot; are starting prices
+        and may vary according to the agreed scope. Custom engagements are
+        quoted separately. Any additional costs, including hosting, AI API
+        consumption and third-party subscriptions, will be communicated
+        separately where applicable.
       </p>
 
       <h2>3. AI readiness assessment</h2>
