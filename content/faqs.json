@@ -8,8 +8,8 @@
     { "question": "How does this pair with governance?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
   ],
   "ai-training": [
-    { "question": "What does training cost per person?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What are the team size minimums?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What does training cost per person?", "answer": "The online AI Masterclass is KSh 25,000 per participant and the three-day in-person AI Masterclass is KSh 35,000 per participant. Corporate AI Training is KSh 25,000 per employee. NGO AI Training is KSh 25,000 per participant. For NGO cohorts, discounts may be negotiated, and donor-funded programmes may receive custom quotations." },
+    { "question": "What are the team size minimums?", "answer": "Corporate AI Training has a minimum of 10 participants. For other formats, contact us to discuss your team." },
     { "question": "How long does training take?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "What tools do you cover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "Do participants need accounts or paid subscriptions?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
@@ -18,7 +18,7 @@
   "ai-implementation": [
     { "question": "Is our data safe?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "Will it work with our existing tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What does a pilot cost?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "What does AI implementation cost?", "answer": "Pricing depends on the scope. A basic AI assistant or chatbot starts from KSh 30,000, single-workflow automation from KSh 120,000, integrated AI automation from KSh 300,000 and custom AI implementation from KSh 500,000. Enterprise implementations receive custom quotations. The Two-Week AI Implementation Sprint starts from KSh 135,000 per organisation. Hosting, AI API usage, third-party subscriptions and major additional development may be charged separately where applicable." },
     { "question": "How long until we see ROI?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "What if it doesn't work for our workflow?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "Who maintains it after handover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
@@ -36,5 +36,19 @@
     { "question": "Where do sessions take place?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "What is the minimum number of participants?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
     { "question": "How does payment work?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+  ],
+  "ngos-development": [
+    { "question": "What does AI training cost for an NGO?", "answer": "NGO AI Training is KSh 25,000 per participant. Cohort discounts are negotiated, and donor-funded programmes may receive custom quotations." },
+    { "question": "Where should a development organisation start?", "answer": "We suggest starting with the free Executive AI Briefing. From there you can choose an AI Readiness and Strategy Assessment, team training, AI strategy and governance development, or a scoped implementation." },
+    { "question": "What does an AI readiness assessment cost?", "answer": "The AI Readiness and Strategy Assessment starts from KSh 75,000 per organisation, and larger or more complex organisations receive scoped quotations. It does not include the full AI strategy and governance development, which is a separate service starting from KSh 150,000 per organisation." },
+    { "question": "Are there extra costs for implementation?", "answer": "Hosting, AI API usage, third-party subscriptions and major additional development may be charged separately where applicable. Implementation starts from KSh 30,000 for a basic AI assistant or chatbot, and enterprise implementations receive custom quotations." },
+    { "question": "Is ongoing support available?", "answer": "AI Advisory is KSh 25,000 per month, AI Adoption Partner is KSh 50,000 per month and Managed AI Support is KSh 100,000 per month. Major development, new integrations, hosting and AI usage costs are charged separately." }
+  ],
+  "smes": [
+    { "question": "What does AI training cost for a team?", "answer": "Corporate AI Training is KSh 25,000 per employee, with a minimum of 10 participants. The online AI Masterclass is KSh 25,000 per participant and the three-day in-person AI Masterclass is KSh 35,000 per participant." },
+    { "question": "What is the difference between the workshop and the implementation sprint?", "answer": "The one-day AI Opportunity Workshop is KSh 75,000 per organisation for up to 15 participants. It identifies where AI can help and produces a shortlist of use cases and next steps. The Two-Week AI Implementation Sprint starts from KSh 135,000 per organisation and delivers a working solution for an agreed use case: configuration or development, testing, demonstration and handover." },
+    { "question": "What does automation cost?", "answer": "Single-workflow automation starts from KSh 120,000, integrated AI automation from KSh 300,000 and custom AI implementation from KSh 500,000. A basic AI assistant or chatbot starts from KSh 30,000. Hosting, AI API usage, third-party subscriptions and major additional development may be charged separately where applicable." },
+    { "question": "Is there a free way to get started?", "answer": "Yes. The Executive AI Briefing is free. Book it to talk through where AI could help your business." },
+    { "question": "Is ongoing support available?", "answer": "AI Advisory is KSh 25,000 per month, AI Adoption Partner is KSh 50,000 per month and Managed AI Support is KSh 100,000 per month. Major development, new integrations, hosting and AI usage costs are charged separately." }
   ]
 }

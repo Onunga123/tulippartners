@@ -1,4 +1,4 @@
-﻿// app/services/ai-implementation/page.tsx
+// app/services/ai-implementation/page.tsx
 // AI Implementation service page per Build Spec §4.5 and PRD Appendix B §3.
 // One JSON-LD graph (Service + FAQPage + BreadcrumbList) per Addendum §1.
 // Proof section (testimonial / case study) is added once real content exists (B2).
@@ -9,6 +9,9 @@ import DeliverablesList from "@/components/DeliverablesList";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion, { getFaqs } from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
+import SectionHeading from "@/components/SectionHeading";
+import PrimaryCTA from "@/components/PrimaryCTA";
+import { formatPrice, getPriceItem } from "@/lib/pricing";
 import { buildMetadata } from "@/lib/seo";
 import {
   breadcrumb,
@@ -63,6 +66,9 @@ const STEPS = [
 ];
 
 export default function AIImplementationPage() {
+  // Price, scope and note come from content/pricing.json through lib/pricing.ts.
+  const sprint = getPriceItem("implementation-sprint");
+
   const schema = buildSchemaGraph([
     serviceNode({
       name: "AI Implementation",
@@ -95,6 +101,36 @@ export default function AIImplementationPage() {
       <DeliverablesList items={DELIVERABLES} />
 
       <ProcessSteps heading="How it works" steps={STEPS} />
+
+      <section className="w-full">
+        <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
+          <SectionHeading
+            heading={sprint.name}
+            subheading="A time-bound engagement that delivers a working solution for an agreed use case."
+          />
+          <article className="flex min-w-0 max-w-prose flex-col gap-3 rounded-lg border border-neutral-300 bg-white p-6 shadow-card">
+            <p className="text-h3 text-brand-700">{formatPrice(sprint)}</p>
+            {sprint.scope ? (
+              <ul className="flex list-disc flex-col gap-1 pl-5 text-small text-neutral-900">
+                {sprint.scope.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+            ) : null}
+            {sprint.note ? (
+              <p className="text-small text-neutral-600">{sprint.note}</p>
+            ) : null}
+          </article>
+          <div>
+            <PrimaryCTA
+              label="Enquire about the Two-Week AI Implementation Sprint"
+              href="/contact?session=implementation-sprint"
+              ctaLocation="implementation_sprint"
+              variant="secondary"
+            />
+          </div>
+        </div>
+      </section>
 
       <FAQAccordion pageKey="ai-implementation" />
 

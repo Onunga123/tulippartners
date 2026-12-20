@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tulip Partners Limited",
   description:
-    "AI strategy, training, implementation and governance consultancy in Nairobi, Kenya.",
+    "AI strategy, training, implementation and governance consultancy in Kenya.",
 };
 
 const gtmId = process.env.NEXT_PUBLIC_GTM_ID;

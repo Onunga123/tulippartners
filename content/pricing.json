@@ -1,0 +1,305 @@
+{
+  "_note": "Single source of truth for approved prices on the industries pages. Source: approved Module 9 commercial brief. Do not change amounts, qualifiers or units without written approval. qualifier: fixed = set price, from = starting price, custom = quotation only, free = no charge. Descriptive copy outside the amounts may be DRAFT pending B7 sign-off.",
+  "currency": "KSh",
+  "groups": [
+    {
+      "id": "training",
+      "name": "AI Training",
+      "curriculumTitle": "Masterclass curriculum",
+      "curriculum": [
+        "AI foundations",
+        "Prompt engineering and advanced LLM usage",
+        "AI-powered research",
+        "Image generation and AI-driven design",
+        "AI-powered video creation",
+        "Productivity and automation",
+        "AI ethics and responsible governance"
+      ],
+      "items": [
+        {
+          "id": "online-masterclass",
+          "name": "Online AI Masterclass",
+          "qualifier": "fixed",
+          "amount": 25000,
+          "unit": "per participant",
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "in-person-masterclass",
+          "name": "Three-day in-person AI Masterclass",
+          "qualifier": "fixed",
+          "amount": 35000,
+          "unit": "per participant",
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "corporate-training",
+          "name": "Corporate AI Training",
+          "qualifier": "fixed",
+          "amount": 25000,
+          "unit": "per employee",
+          "condition": "Minimum 10 participants",
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "ngo-training",
+          "name": "NGO AI Training",
+          "qualifier": "fixed",
+          "amount": 25000,
+          "unit": "per participant",
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": "Cohort discounts are negotiated. Donor-funded programmes may receive custom quotations.",
+          "audiences": ["ngo"]
+        }
+      ]
+    },
+    {
+      "id": "assessment",
+      "name": "AI Assessment",
+      "items": [
+        {
+          "id": "readiness-assessment",
+          "name": "AI Readiness and Strategy Assessment",
+          "qualifier": "from",
+          "amount": 75000,
+          "unit": "per organisation",
+          "condition": null,
+          "scope": [
+            "Stakeholder interviews",
+            "Organisational AI readiness assessment",
+            "Business process analysis",
+            "Identification and prioritisation of AI opportunities",
+            "AI risks and governance considerations",
+            "Written assessment report",
+            "Practical 90-day implementation roadmap",
+            "Management presentation"
+          ],
+          "positioning": null,
+          "note": "Larger or more complex organisations receive scoped quotations.",
+          "audiences": ["ngo", "sme"]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "name": "AI Strategy and Governance",
+      "items": [
+        {
+          "id": "strategy-governance",
+          "name": "AI Strategy and Governance Development",
+          "qualifier": "from",
+          "amount": 150000,
+          "unit": "per organisation",
+          "condition": null,
+          "scope": [
+            "Detailed AI strategy",
+            "Business cases and prioritised investments",
+            "Implementation priorities",
+            "Governance framework and organisational AI usage policy",
+            "Technology recommendations",
+            "12-month implementation roadmap",
+            "Executive presentation"
+          ],
+          "positioning": null,
+          "note": "Builds on the AI Readiness and Strategy Assessment. Larger engagements receive customised quotations.",
+          "audiences": ["ngo", "sme"]
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "name": "AI Implementation and Automation",
+      "groupNote": "Hosting, AI API usage, third-party subscriptions and major additional development may be charged separately where applicable.",
+      "items": [
+        {
+          "id": "basic-assistant",
+          "name": "Basic AI assistant or chatbot",
+          "qualifier": "from",
+          "amount": 30000,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "single-workflow",
+          "name": "Single-workflow automation",
+          "qualifier": "from",
+          "amount": 120000,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "integrated-automation",
+          "name": "Integrated AI automation",
+          "qualifier": "from",
+          "amount": 300000,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "custom-implementation",
+          "name": "Custom AI implementation",
+          "qualifier": "from",
+          "amount": 500000,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "enterprise-implementation",
+          "name": "Enterprise implementation",
+          "qualifier": "custom",
+          "amount": null,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "implementation-sprint",
+          "name": "Two-Week AI Implementation Sprint",
+          "qualifier": "from",
+          "amount": 135000,
+          "unit": "per organisation",
+          "condition": null,
+          "scope": [
+            "Agreement on a defined use case",
+            "Configuration or development of the agreed solution",
+            "Testing",
+            "Demonstration",
+            "Handover"
+          ],
+          "positioning": null,
+          "note": "Hosting, AI API consumption and third-party subscriptions are charged separately. Exact deliverables depend on the agreed use case.",
+          "audiences": ["ngo", "sme"]
+        }
+      ]
+    },
+    {
+      "id": "advisory",
+      "name": "AI Advisory and Continuous Support",
+      "groupNote": "Major development, new integrations, hosting and AI usage costs are charged separately.",
+      "items": [
+        {
+          "id": "ai-advisory",
+          "name": "AI Advisory",
+          "qualifier": "fixed",
+          "amount": 25000,
+          "unit": "per month",
+          "condition": null,
+          "scope": null,
+          "positioning": [
+            "Scheduled advisory",
+            "AI tool and subscription guidance",
+            "Adoption review",
+            "Recommendations",
+            "Routine email support"
+          ],
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "ai-adoption-partner",
+          "name": "AI Adoption Partner",
+          "qualifier": "fixed",
+          "amount": 50000,
+          "unit": "per month",
+          "condition": null,
+          "scope": null,
+          "positioning": [
+            "More frequent advisory",
+            "Adoption and performance reviews",
+            "Governance guidance",
+            "Staff refresher sessions",
+            "Quarterly management reporting"
+          ],
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "managed-ai-support",
+          "name": "Managed AI Support",
+          "qualifier": "fixed",
+          "amount": 100000,
+          "unit": "per month",
+          "condition": null,
+          "scope": null,
+          "positioning": [
+            "Ongoing advisory",
+            "Deployed workflow optimisation",
+            "Technical coordination",
+            "Governance reviews",
+            "Staff support",
+            "Monthly performance reporting"
+          ],
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        }
+      ]
+    },
+    {
+      "id": "workshops",
+      "name": "Briefing and Workshop",
+      "items": [
+        {
+          "id": "executive-briefing",
+          "name": "Executive AI Briefing",
+          "qualifier": "free",
+          "amount": 0,
+          "unit": null,
+          "condition": null,
+          "scope": null,
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        },
+        {
+          "id": "ai-opportunity-workshop",
+          "name": "AI Opportunity Workshop",
+          "qualifier": "fixed",
+          "amount": 75000,
+          "unit": "per organisation",
+          "condition": "One day, up to 15 participants",
+          "scope": [
+            "Overview of AI opportunities relevant to the organisation",
+            "Identification of priority business processes",
+            "Shortlist of potential AI use cases",
+            "Initial recommendations and next steps"
+          ],
+          "positioning": null,
+          "note": null,
+          "audiences": ["ngo", "sme"]
+        }
+      ]
+    }
+  ]
+}

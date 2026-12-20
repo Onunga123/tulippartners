@@ -1,5 +1,5 @@
 {
-  "_note": "Single source for /workshops cards, ?session= values and Cal.com mapping. Audience and deliverable copy is DRAFT pending B7 sign-off. Internal key readiness-sprint maps to Cal.com slug readiness-policy-sprint (they differ on purpose). custom has no Cal.com event and falls back to the default briefing.",
+  "_note": "Single source for /workshops cards, ?session= values and Cal.com mapping. aliases lists older keys that still resolve to the entry, so existing booking links keep working. listedOnWorkshops controls whether /workshops shows a card for the entry. Keys and Cal.com slugs differ on purpose until the Cal.com events are renamed: ai-opportunity-workshop maps to slug team-workshop and implementation-sprint maps to slug readiness-policy-sprint. custom has no Cal.com event and falls back to the default briefing. Audience and deliverable copy is DRAFT pending B7 sign-off.",
   "sessions": [
     {
       "key": "executive-briefing",
@@ -11,31 +11,37 @@
       "priceNote": null,
       "scopingNote": null,
       "ctaLabel": "Book this briefing",
-      "calSlug": "executive-briefing"
+      "calSlug": "executive-briefing",
+      "aliases": [],
+      "listedOnWorkshops": true
     },
     {
-      "key": "team-workshop",
-      "name": "1-Day Team Workshop",
+      "key": "ai-opportunity-workshop",
+      "name": "AI Opportunity Workshop",
       "duration": "1 day",
-      "audience": "Teams of up to 15 people who need a shared, practical understanding of AI.",
-      "deliverable": "A hands-on day of practical AI skills for your team, tailored to your organisation.",
+      "audience": "Organisations that want to find where AI can help, with up to 15 participants.",
+      "deliverable": "An overview of AI opportunities relevant to your organisation, the priority business processes, a shortlist of potential AI use cases, and initial recommendations and next steps.",
       "priceLabel": "KSh 75,000",
-      "priceNote": "Flat fee per company (up to 15 people), not per person",
-      "scopingNote": "Final pricing confirmed after a short scoping call",
-      "ctaLabel": "Book this session",
-      "calSlug": "team-workshop"
+      "priceNote": "Fixed fee per organisation, covering up to 15 participants.",
+      "scopingNote": null,
+      "ctaLabel": "Book this workshop",
+      "calSlug": "team-workshop",
+      "aliases": ["team-workshop"],
+      "listedOnWorkshops": true
     },
     {
-      "key": "readiness-sprint",
-      "name": "2-Week Readiness & Policy Sprint",
-      "duration": "2 weeks (booking is a 60-minute kickoff call)",
-      "audience": "Organisations preparing to adopt AI responsibly.",
-      "deliverable": "An AI readiness assessment and a draft AI policy for your organisation.",
-      "priceLabel": "KSh 135,000",
-      "priceNote": "Flat fee per company, not per person",
-      "scopingNote": "Final pricing confirmed after a short scoping call",
-      "ctaLabel": "Book the kickoff call",
-      "calSlug": "readiness-policy-sprint"
+      "key": "implementation-sprint",
+      "name": "Two-Week AI Implementation Sprint",
+      "duration": "Two weeks",
+      "audience": "Organisations ready to put AI to work on an agreed use case.",
+      "deliverable": "A working solution for an agreed use case: configuration or development, testing, a demonstration and handover.",
+      "priceLabel": "Starting from KSh 135,000",
+      "priceNote": "Per organisation. Hosting, AI API consumption and third-party subscriptions are charged separately. Exact deliverables depend on the agreed use case.",
+      "scopingNote": null,
+      "ctaLabel": "Enquire about the Two-Week AI Implementation Sprint",
+      "calSlug": "readiness-policy-sprint",
+      "aliases": ["readiness-sprint"],
+      "listedOnWorkshops": false
     },
     {
       "key": "custom",
@@ -47,7 +53,9 @@
       "priceNote": null,
       "scopingNote": null,
       "ctaLabel": "Request a custom session",
-      "calSlug": null
+      "calSlug": null,
+      "aliases": [],
+      "listedOnWorkshops": false
     }
   ]
 }

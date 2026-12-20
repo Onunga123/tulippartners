@@ -1,4 +1,4 @@
-﻿// lib/content.ts
+// lib/content.ts
 // Content engine for case studies and insights (Module 8).
 // Reads MDX files from content/case-studies and content/insights, validates every file
 // (drafts included) and throws one clear error listing every problem, so the build fails.
@@ -68,6 +68,34 @@ export interface InsightPost {
   readTime: string;
 }
 
+export const INDUSTRY_SLUGS = ["ngos-development", "smes"] as const;
+export type IndustrySlug = (typeof INDUSTRY_SLUGS)[number];
+
+export const INDUSTRY_AUDIENCES = ["ngo", "sme"] as const;
+export type IndustryAudience = (typeof INDUSTRY_AUDIENCES)[number];
+
+// Each sector page may only use its own audience, so one sector's prices can never appear on the other's page.
+const INDUSTRY_AUDIENCE_BY_SLUG: Record<IndustrySlug, IndustryAudience> = {
+  "ngos-development": "ngo",
+  smes: "sme",
+};
+
+// "draft" copy is awaiting owner sign-off. Only the owner changes it to "approved".
+const COPY_STATUSES = ["draft", "approved"] as const;
+
+export interface Industry {
+  slug: IndustrySlug;
+  audience: IndustryAudience;
+  name: string;
+  cardDescription: string;
+  metaTitle: string;
+  metaDescription: string;
+  heading: string;
+  subheading: string;
+  copyStatus: (typeof COPY_STATUSES)[number];
+  body: string;
+}
+
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const TITLE_MAX = 60;
 const WORDS_PER_MINUTE = 200;
@@ -87,7 +115,7 @@ interface RawEntry {
 
 /* ---------- Reading files ---------- */
 
-function readRaw(dir: "case-studies" | "insights", problems: Problem[]): RawEntry[] {
+function readRaw(dir: "case-studies" | "insights" | "industries", problems: Problem[]): RawEntry[] {
   const folder = path.join(process.cwd(), "content", dir);
   if (!fs.existsSync(folder)) return [];
   const entries: RawEntry[] = [];
@@ -431,6 +459,63 @@ function toInsight(entry: RawEntry, problems: Problem[]): InsightPost | null {
   };
 }
 
+function toIndustry(entry: RawEntry, problems: Problem[]): Industry | null {
+  const slug = oneOf(entry, "slug", INDUSTRY_SLUGS, problems);
+  const audience = oneOf(entry, "audience", INDUSTRY_AUDIENCES, problems);
+  const name = text(entry, "name", problems, "the sector name shown on its card");
+  const cardDescription = text(
+    entry,
+    "cardDescription",
+    problems,
+    "one or two sentences shown on the sector card",
+  );
+  const metaTitle = text(
+    entry,
+    "metaTitle",
+    problems,
+    "the exact approved page title, including the | Tulip Partners suffix",
+  );
+  const metaDescription = text(entry, "metaDescription", problems, "the exact approved meta description");
+  const heading = text(entry, "heading", problems, "the page H1");
+  const subheading = text(entry, "subheading", problems, "the line shown under the H1");
+  const copyStatus = oneOf(entry, "copyStatus", COPY_STATUSES, problems);
+
+  if (
+    slug === null ||
+    audience === null ||
+    name === null ||
+    cardDescription === null ||
+    metaTitle === null ||
+    metaDescription === null ||
+    heading === null ||
+    subheading === null ||
+    copyStatus === null
+  ) {
+    return null;
+  }
+  if (audience !== INDUSTRY_AUDIENCE_BY_SLUG[slug]) {
+    problems.push({
+      file: entry.file,
+      field: "audience",
+      problem: `is "${audience}", which does not match the slug "${slug}"`,
+      expected: INDUSTRY_AUDIENCE_BY_SLUG[slug],
+    });
+    return null;
+  }
+  return {
+    slug,
+    audience,
+    name,
+    cardDescription,
+    metaTitle,
+    metaDescription,
+    heading,
+    subheading,
+    copyStatus,
+    body: entry.body,
+  };
+}
+
 function uniqueSlugs<T extends { slug: string }>(
   items: { item: T; file: string }[],
   problems: Problem[],
@@ -467,6 +552,7 @@ function formatProblems(problems: Problem[]): string {
 /* ---------- Loading ---------- */
 
 interface Collections {
+  industries: Industry[];
   caseStudies: CaseStudy[];
   insights: InsightPost[];
 }
@@ -493,6 +579,24 @@ function load(): Collections {
   }
   const insights = uniqueSlugs(insightItems, problems);
 
+  const industryEntries = readRaw("industries", problems);
+  const industryItems: { item: Industry; file: string }[] = [];
+  for (const entry of industryEntries) {
+    const item = toIndustry(entry, problems);
+    if (item) industryItems.push({ item, file: entry.file });
+  }
+  const industries = uniqueSlugs(industryItems, problems);
+  for (const required of INDUSTRY_SLUGS) {
+    if (!industryEntries.some((e) => e.data.slug === required)) {
+      problems.push({
+        file: "content/industries",
+        field: "slug",
+        problem: `has no file for "${required}"`,
+        expected: `an MDX file whose slug is "${required}"`,
+      });
+    }
+  }
+  industries.sort((a, b) => INDUSTRY_SLUGS.indexOf(a.slug) - INDUSTRY_SLUGS.indexOf(b.slug));
   if (problems.length > 0) throw new Error(formatProblems(problems));
 
   const newestFirst = <T extends { publishedAt: string; title: string }>(a: T, b: T) =>
@@ -500,7 +604,14 @@ function load(): Collections {
   caseStudies.sort(newestFirst);
   insights.sort(newestFirst);
 
-  const result = { caseStudies, insights };
+  const draftIndustries = industries.filter((i) => i.copyStatus === "draft");
+  if (draftIndustries.length > 0 && process.env.NODE_ENV === "production") {
+    console.warn(
+      `Content notice: ${draftIndustries.length} industry page(s) still carry DRAFT copy awaiting sign-off: ${draftIndustries.map((i) => i.slug).join(", ")}`,
+    );
+  }
+
+  const result = { caseStudies, insights, industries };
   if (process.env.NODE_ENV === "production") cached = result;
   return result;
 }
@@ -540,6 +651,20 @@ export function getRelatedInsights(post: InsightPost, limit = 3): InsightPost[] 
   return getInsights()
     .filter((p) => p.pillar === post.pillar && p.slug !== post.slug)
     .slice(0, limit);
+}
+
+/** Both sector pages, in a fixed order. */
+export function getIndustries(): Industry[] {
+  return load().industries;
+}
+
+export function getIndustryBySlug(slug: string): Industry | undefined {
+  return getIndustries().find((i) => i.slug === slug);
+}
+
+/** Sector pages whose copy is still a draft awaiting sign-off. For release checks only. */
+export function getDraftIndustries(): Industry[] {
+  return getIndustries().filter((i) => i.copyStatus === "draft");
 }
 
 /** "5 January 2026" from a YYYY-MM-DD string. */

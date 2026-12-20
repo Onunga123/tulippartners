@@ -7,6 +7,6 @@ export function GET() {
   return renderOgImage({
     label: "AI consultancy",
     title: "Practical AI Strategy, Training & Governance in Kenya",
-    footer: "Nairobi, Kenya",
+    footer: "Kenya",
   });
 }

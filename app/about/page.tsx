@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
 import SectionHeading from "@/components/SectionHeading";
@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 import { buildSchemaGraph, breadcrumb, aboutPageNode } from "@/lib/schema";
 
 const PATH = "/about";
-const TITLE = "About Tulip Partners | AI Consultancy in Nairobi, Kenya";
+const TITLE = "About Tulip Partners | AI Consultancy in Kenya";
 const DESCRIPTION =
   "Why we exist: bridging the gap between AI hype and practical operations \u2014 plain language, compliance-first, human-centred. Meet the firm.";
 
@@ -76,7 +76,7 @@ export default function AboutPage() {
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
         heading="Bridging AI hype and practical operations"
-        subheading="Tulip Partners is an AI consultancy in Nairobi. We help organisations adopt AI in plain language, with compliance first and people at the centre."
+        subheading="Tulip Partners is an AI consultancy in Kenya. We help organisations adopt AI in plain language, with compliance first and people at the centre."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
       />

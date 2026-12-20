@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -6,7 +6,7 @@ import Cal, { getCalApi } from "@calcom/embed-react";
 import { track, ANALYTICS_EVENTS } from "@/lib/analytics";
 import sessionsData from "@/content/sessions.json";
 
-type Session = { key: string; name: string; calSlug: string | null };
+type Session = { key: string; name: string; calSlug: string | null; aliases?: string[] };
 
 const sessions: Session[] = sessionsData.sessions;
 
@@ -43,7 +43,11 @@ export default function BookingWidget({
 }: BookingWidgetProps) {
   const searchParams = useSearchParams();
   const requestedKey = searchParams.get("session");
-  const requested = sessions.find((s) => s.key === requestedKey);
+  const requested = sessions.find(
+    (s) =>
+      s.key === requestedKey ||
+      (requestedKey !== null && (s.aliases ?? []).includes(requestedKey)),
+  );
   const fallbackSession =
     sessions.find((s) => s.key === DEFAULT_SESSION_KEY) ?? sessions[0];
   // Missing, invalid or "custom" (no Cal.com event) silently uses the default view.

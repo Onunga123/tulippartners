@@ -1,5 +1,5 @@
-﻿import type { MetadataRoute } from "next";
-import { getCaseStudies, getInsights } from "@/lib/content";
+import type { MetadataRoute } from "next";
+import { getCaseStudies, getIndustries, getInsights } from "@/lib/content";
 import team from "@/content/team.json";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/ai-training",
     "/services/ai-implementation",
     "/services/ai-governance",
+    "/industries",
     "/about",
     "/team",
     "/workshops",
@@ -43,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...corePaths.map((p) => entry(p, "monthly", 0.8)),
     entry("/case-studies", "weekly", 0.8),
     entry("/insights", "weekly", 0.8),
+    ...getIndustries().map((i) => entry(`/industries/${i.slug}`, "monthly", 0.8)),
     ...team.members.map((m) => entry(`/team/${m.slug}`, "monthly", 0.6)),
     ...getCaseStudies().map((c) =>
       entry(`/case-studies/${c.slug}`, "monthly", 0.7, new Date(c.publishedAt)),

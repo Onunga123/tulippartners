@@ -1,4 +1,4 @@
-﻿import { notFound } from "next/navigation";
+import { notFound } from "next/navigation";
 import { getInsights, getInsightBySlug } from "@/lib/content";
 import { renderOgImage } from "@/lib/og";
 
@@ -20,6 +20,6 @@ export async function GET(
   return renderOgImage({
     label: `Insights - ${post.pillar}`,
     title: post.title,
-    footer: "Tulip Partners | Nairobi, Kenya",
+    footer: "Tulip Partners | Kenya",
   });
 }
