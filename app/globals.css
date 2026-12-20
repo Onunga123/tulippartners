@@ -56,4 +56,8 @@
     outline: 3px solid var(--color-brand-600);
     outline-offset: 2px;
   }
+  /* Dark bands (footer, call-to-action) get a white ring so it stays visible. */
+  .on-dark :where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline-color: #fff;
+  }
 }
