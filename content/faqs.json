@@ -1,41 +1,41 @@
 {
   "ai-strategy": [
-    { "question": "What does an AI strategy cost?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "How long does it take?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What do we get at the end, exactly?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "We already use ChatGPT - do we still need this?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Do you recommend specific vendors?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "How does this pair with governance?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+    { "question": "What does an AI strategy cost?", "answer": "AI Strategy and Governance Development starts at KSh 150,000 per organisation. The AI Readiness and Strategy Assessment starts at KSh 75,000. Larger engagements receive customised quotations." },
+    { "question": "How long does it take?", "answer": "The initial workflow audit usually takes one to two weeks. The overall timeline depends on the organisation and agreed scope." },
+    { "question": "What do we get at the end, exactly?", "answer": "The assessment provides a written report, prioritised AI opportunities and a practical 90-day roadmap. Strategy development adds a detailed AI strategy, governance framework, usage policy and 12-month roadmap." },
+    { "question": "We already use ChatGPT - do we still need this?", "answer": "Using AI tools is different from having an organisational AI strategy. We help identify valuable opportunities, manage risks and establish a practical adoption roadmap." },
+    { "question": "Do you recommend specific vendors?", "answer": "Yes. Where appropriate, we recommend AI tools and technologies based on your organisation's needs, use cases and budget." },
+    { "question": "How does this pair with governance?", "answer": "Strategy identifies where AI can add value; governance establishes how it should be used responsibly. Our strategy and governance service combines both, starting at KSh 150,000 per organisation." }
   ],
   "ai-training": [
     { "question": "What does training cost per person?", "answer": "The online AI Masterclass is KSh 25,000 per participant and the three-day in-person AI Masterclass is KSh 35,000 per participant. Corporate AI Training is KSh 25,000 per employee. NGO AI Training is KSh 25,000 per participant. For NGO cohorts, discounts may be negotiated, and donor-funded programmes may receive custom quotations." },
     { "question": "What are the team size minimums?", "answer": "Corporate AI Training has a minimum of 10 participants. For other formats, contact us to discuss your team." },
-    { "question": "How long does training take?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What tools do you cover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Do participants need accounts or paid subscriptions?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What happens after training - how does it stick?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+    { "question": "How long does training take?", "answer": "The in-person AI Masterclass runs for three days. Other training programmes are arranged according to the organisation's needs." },
+    { "question": "What tools do you cover?", "answer": "Training covers AI foundations, prompt engineering, research, image and video creation, productivity and automation, and responsible AI governance." },
+    { "question": "Do participants need accounts or paid subscriptions?", "answer": "Requirements depend on the tools selected for the programme. We confirm any account or subscription requirements before training." },
+    { "question": "What happens after training - how does it stick?", "answer": "Ongoing support is available through our monthly AI Advisory, AI Adoption Partner and Managed AI Support services, starting at KSh 25,000 per month." }
   ],
   "ai-implementation": [
-    { "question": "Is our data safe?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Will it work with our existing tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
+    { "question": "Is our data safe?", "answer": "Data protection depends on the solution, hosting arrangements and third-party services involved. We consider data-handling requirements when agreeing on the use case. We do not offer blanket security or compliance guarantees." },
+    { "question": "Will it work with our existing tools?", "answer": "We assess your existing systems and the agreed use case before development. Integration feasibility depends on the systems involved and the required functionality." },
     { "question": "What does AI implementation cost?", "answer": "Pricing depends on the scope. A basic AI assistant or chatbot starts from KSh 30,000, single-workflow automation from KSh 120,000, integrated AI automation from KSh 300,000 and custom AI implementation from KSh 500,000. Enterprise implementations receive custom quotations. The Two-Week AI Implementation Sprint starts from KSh 135,000 per organisation. Hosting, AI API usage, third-party subscriptions and major additional development may be charged separately where applicable." },
-    { "question": "How long until we see ROI?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What if it doesn't work for our workflow?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Who maintains it after handover?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+    { "question": "How long until we see ROI?", "answer": "Results depend on the use case, implementation and adoption. We recommend establishing a baseline and measuring performance after implementation." },
+    { "question": "What if it doesn't work for our workflow?", "answer": "We assess workflow suitability before implementation and test the agreed solution before handover. Not every process is suitable for AI." },
+    { "question": "Who maintains it after handover?", "answer": "Your team receives handover documentation and a walkthrough. Ongoing assistance is available through our AI Advisory, AI Adoption Partner and Managed AI Support plans." }
   ],
   "ai-governance": [
-    { "question": "Is it legal for staff to use ChatGPT with client data?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What does the ODPC require of organisations using AI?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "How long to a signed-off policy?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Does this cover our website and analytics tools?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What if a breach happens after?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Do small organisations really need this?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+    { "question": "Is it legal for staff to use ChatGPT with client data?", "answer": "It depends on the data, client agreements and the AI tool's data-handling practices. Personal data must be handled in accordance with Kenya's Data Protection Act, 2019. Organisations should establish clear rules for what staff may share with AI tools." },
+    { "question": "What does the ODPC require of organisations using AI?", "answer": "The Data Protection Act applies when AI processes personal data. The ODPC's AI guidance addresses issues including high-risk assessments, transparency, human oversight and data transfers. Our governance work helps organisations assess their AI practices, but does not guarantee legal compliance." },
+    { "question": "How long to a signed-off policy?", "answer": "The timeline depends on the organisation's review and approval process. We agree the delivery schedule at the start of the engagement." },
+    { "question": "Does this cover our website and analytics tools?", "answer": "Our governance work covers website or analytics tools where they form part of an AI use case. General website privacy, cookies and non-AI analytics are outside the standard scope." },
+    { "question": "What if a breach happens after?", "answer": "An AI policy cannot eliminate every data breach. Organisations remain responsible for meeting applicable reporting obligations, including notifying the ODPC within 72 hours where the law requires it." },
+    { "question": "Do small organisations really need this?", "answer": "Yes, particularly where staff use AI with personal, client or donor information. Policies can be proportionate to the organisation's size and risks." }
   ],
   "workshops": [
-    { "question": "How are session dates set?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "Where do sessions take place?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "What is the minimum number of participants?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" },
-    { "question": "How does payment work?", "answer": "[B7 PLACEHOLDER: answer pending owner sign-off]" }
+    { "question": "How are session dates set?", "answer": "Choose an available slot through the booking calendar. For customised sessions or alternative arrangements, contact us directly." },
+    { "question": "Where do sessions take place?", "answer": "We serve organisations across Kenya. Session format and location are agreed during booking, subject to delivery arrangements." },
+    { "question": "What is the minimum number of participants?", "answer": "The AI Opportunity Workshop costs KSh 75,000 per organisation and accommodates up to 15 participants. The Executive AI Briefing is free." },
+    { "question": "How does payment work?", "answer": "The Executive AI Briefing is free. The AI Opportunity Workshop costs KSh 75,000 per organisation, with payment arrangements confirmed during booking." }
   ],
   "ngos-development": [
     { "question": "What does AI training cost for an NGO?", "answer": "NGO AI Training is KSh 25,000 per participant. Cohort discounts are negotiated, and donor-funded programmes may receive custom quotations." },
