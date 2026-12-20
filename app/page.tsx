@@ -99,9 +99,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="bg-white">
-        <ProcessSteps />
-      </div>
+      <ProcessSteps />
 
       <StatBlock
         variant="metrics"

@@ -61,3 +61,10 @@
     outline-color: #fff;
   }
 }
+
+/* Banded pages: after the hero, every second content section gets a faint
+   green tint so long pages have rhythm. Sections that set their own
+   background (hero, banners, call-to-action) are left alone. */
+main > div > section.bg-brand-50 ~ section:not([class*="bg-"]):nth-of-type(odd) {
+  background-color: #F7FBF9;
+}
