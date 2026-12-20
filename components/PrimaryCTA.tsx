@@ -11,7 +11,7 @@ interface PrimaryCTAProps {
   label: string;
   href: string;
   ctaLocation: string; // e.g. "hero", "cta_section", "nav", "result_page"
-  variant?: "primary" | "secondary";
+  variant?: "primary" | "secondary" | "inverse";
 }
 
 export default function PrimaryCTA({
@@ -30,7 +30,9 @@ export default function PrimaryCTA({
   const variantClasses =
     variant === "primary"
       ? "bg-brand-500 text-white hover:bg-brand-600"
-      : "bg-transparent text-brand-600 border border-brand-500 hover:bg-brand-50";
+      : variant === "inverse"
+        ? "bg-white text-brand-900 hover:bg-brand-100"
+        : "bg-transparent text-brand-600 border border-brand-500 hover:bg-brand-50";
 
   return (
     <Link

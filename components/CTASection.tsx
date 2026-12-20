@@ -42,23 +42,23 @@ export default function CTASection({
   };
 
   return (
-    <section className="w-full bg-neutral-100">
+    <section className="on-dark w-full bg-brand-600">
       <div className="max-w-content mx-auto px-gutter py-section-sm text-center flex flex-col items-center gap-4">
-        <h2 className="text-h2 font-semibold text-neutral-900">{heading}</h2>
+        <h2 className="text-h2 font-semibold text-white">{heading}</h2>
         {subheading && (
-          <p className="text-small text-neutral-600 max-w-prose">{subheading}</p>
+          <p className="text-small text-brand-100 max-w-prose">{subheading}</p>
         )}
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center mt-2">
           <PrimaryCTA
             label={primaryLabel}
             href={primaryHref}
-            ctaLocation="cta_section"
+            ctaLocation="cta_section" variant="inverse"
           />
           {secondary && (
             <a
               href={secondary.href}
               onClick={handleSecondaryClick}
-              className="text-small font-semibold text-brand-600 hover:text-brand-700"
+              className="text-small font-semibold text-white underline hover:text-brand-100"
             >
               {secondary.label}
             </a>
@@ -70,7 +70,7 @@ export default function CTASection({
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleWhatsAppClick}
-            className="inline-flex min-h-[44px] items-center text-small font-semibold text-brand-600 hover:text-brand-700"
+            className="inline-flex min-h-[44px] items-center text-small font-semibold text-white underline hover:text-brand-100"
           >
             Or message us on WhatsApp: +{whatsappNumber}
             <span className="sr-only"> (opens in a new tab)</span>
