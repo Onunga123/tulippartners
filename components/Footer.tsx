@@ -2,6 +2,7 @@
 // Footer per Build Spec Section 3: 4 columns + bottom bar, NAP per Addendum Section 8.
 
 import Link from "next/link";
+import Image from "next/image";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
 const CONTACT_EMAIL =
@@ -16,7 +17,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 min-w-0">
           {/* Column 1 - Brand */}
           <div className="flex flex-col gap-3 min-w-0">
-            <span className="text-h3 font-bold text-neutral-900">Tulip Partners</span>
+            <Link href="/" className="inline-flex self-start">
+              <Image
+                src="/logo.png"
+                alt="Tulip Partners"
+                width={2172}
+                height={724}
+                sizes="120px"
+                className="h-10 w-auto mix-blend-multiply"
+              />
+            </Link>
             <p className="text-small text-neutral-600">
               We turn AI ambition into working systems — strategy, skills,
               implementation and governance for Kenyan organisations.
