@@ -1,4 +1,4 @@
-﻿// components/Header.tsx
+// components/Header.tsx
 // Primary navigation per Build Spec §2: 6 nav items + 1 CTA, capped, dropdowns for
 // Services/Industries/About, mobile hamburger -> accordion, sticky with CTA always visible.
 
@@ -6,6 +6,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import PrimaryCTA from "@/components/PrimaryCTA";
 
 const NAV_ITEMS = [
@@ -47,8 +48,16 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-neutral-50 border-b border-neutral-300" style={{ paddingTop: "env(safe-area-inset-top, 0px)" }}>
       <div className="max-w-content mx-auto flex items-center justify-between px-gutter py-4">
-        <Link href="/" className="text-h3 font-bold text-neutral-900">
-          Tulip Partners
+        <Link href="/" className="flex items-center">
+          <Image
+            src="/logo.png"
+            alt="Tulip Partners"
+            width={2172}
+            height={724}
+            loading="eager"
+            sizes="(min-width: 1024px) 144px, 120px"
+            className="h-10 w-auto lg:h-12 mix-blend-multiply"
+          />
         </Link>
 
         <nav aria-label="Primary" className="hidden lg:flex items-center gap-6">
