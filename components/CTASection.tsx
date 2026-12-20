@@ -58,7 +58,7 @@ export default function CTASection({
             <a
               href={secondary.href}
               onClick={handleSecondaryClick}
-              className="text-small font-semibold text-white underline hover:text-brand-100"
+              className="inline-flex min-h-[44px] items-center text-small font-semibold text-white underline hover:text-brand-100"
             >
               {secondary.label}
             </a>

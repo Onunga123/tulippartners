@@ -21,7 +21,7 @@ export default function Hero({
   primaryHref = "/contact",
 }: HeroProps) {
   return (
-    <section className="w-full">
+    <section className="w-full bg-brand-50 border-b border-brand-100">
       <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col items-center gap-6 text-center">
         <h1 className="max-w-prose text-display font-semibold text-neutral-900">
           {heading}
