@@ -1,4 +1,4 @@
-﻿// components/ContactForm.tsx
+// components/ContactForm.tsx
 // Enquiry form per Build Spec §6 (max 6 fields, honeypot) with failure states per Addendum §7
 // and accessibility per Addendum §3. Posts to /api/contact (route + email delivery: Module 5).
 
@@ -47,7 +47,7 @@ const EMPTY_VALUES: FormValues = {
 };
 
 const INPUT_CLASS =
-  "min-h-[44px] w-full rounded-lg border border-neutral-300 bg-white px-4 py-2 text-body text-neutral-900 aria-[invalid=true]:border-error";
+  "min-h-[44px] w-full rounded-lg border border-neutral-500 bg-white px-4 py-2 text-body text-neutral-900 aria-[invalid=true]:border-error";
 
 function subscribeOnline(callback: () => void) {
   window.addEventListener("online", callback);
