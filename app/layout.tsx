@@ -5,7 +5,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import { orgNode, buildSchemaGraph } from "@/lib/schema";
+import { orgNode, websiteNode, buildSchemaGraph } from "@/lib/schema";
 import { canonicalOrigin } from "@/lib/seo";
 
 const geistSans = Geist({
@@ -30,11 +30,7 @@ const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
 export default function RootLayout({ children }: LayoutProps<"/">) {
   const schema = buildSchemaGraph([
     orgNode(),
-    {
-      "@type": "WebSite",
-      name: "Tulip Partners Limited",
-      url: canonicalOrigin(),
-    },
+    websiteNode(),
   ]);
 
   return (

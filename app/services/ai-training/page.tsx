@@ -20,7 +20,7 @@ import {
 
 const PATH = "/services/ai-training";
 const DESCRIPTION =
-  "AI training for organisations across Kenya: online and in-person masterclasses, plus corporate and NGO training. The Online AI Masterclass is KSh 25,000 per participant.";
+  "Online and in-person AI masterclasses, plus corporate and NGO training across Kenya. The Online AI Masterclass is KSh 25,000 per participant.";
 
 export const metadata = buildMetadata({
   title: "AI Training for Organisations in Kenya | Tulip Partners",

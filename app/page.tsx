@@ -1,4 +1,4 @@
-﻿// app/page.tsx
+// app/page.tsx
 // Home page per Build Spec §4.1. Layout already provides <main id="main-content">,
 // so this page uses a <div> root (no nested <main>).
 // Homepage metadata uses the shared helper so this page has one canonical URL.
@@ -12,14 +12,44 @@ import StatBlock from "@/components/StatBlock";
 import PrimaryCTA from "@/components/PrimaryCTA";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
+import { absoluteUrl, buildSchemaGraph, itemListNode, pageNode } from "@/lib/schema";
 
 export const metadata = buildMetadata({
-  title: "Tulip Partners Limited",
+  title: "AI Strategy, Training & Governance Consultancy in Kenya | Tulip Partners",
   description:
-    "AI strategy, training, implementation and governance consultancy in Kenya.",
+    "Tulip Partners helps Kenyan SMEs, NGOs and institutions adopt AI \u2014 with strategy, skills, working systems and compliance. Book a free executive briefing.",
   path: "/",
   exactTitle: true,
 });
+
+const SERVICE_ITEMS = [
+  { name: "AI Strategy & Roadmapping", path: "/services/ai-strategy" },
+  { name: "AI Training", path: "/services/ai-training" },
+  { name: "AI Implementation", path: "/services/ai-implementation" },
+  { name: "AI Governance & Compliance", path: "/services/ai-governance" },
+];
+
+// Home graph per Addendum section 1: a WebPage that references #org, plus an ItemList
+// of the four services, each pointing at its Service @id. No FAQPage on the home page.
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "WebPage",
+    name: String(metadata.title),
+    description: String(metadata.description),
+    path: "/",
+    aboutOrg: true,
+  }),
+  itemListNode({
+    name: "Tulip Partners services",
+    path: "/",
+    items: SERVICE_ITEMS.map((service) => ({
+      type: "Service",
+      id: `${absoluteUrl(service.path)}#service`,
+      name: service.name,
+      url: absoluteUrl(service.path),
+    })),
+  }),
+]);
 
 // Empty until 3+ real client/partner logos exist; LogoStrip renders nothing below 3.
 const LOGOS: Logo[] = [];
@@ -27,6 +57,10 @@ const LOGOS: Logo[] = [];
 export default function HomePage() {
   return (
     <div className="bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <Hero />
 
       <LogoStrip logos={LOGOS} />

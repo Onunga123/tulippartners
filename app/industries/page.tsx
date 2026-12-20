@@ -1,6 +1,6 @@
-﻿// app/industries/page.tsx
+// app/industries/page.tsx
 // Industries hub per Build Spec and PRD Module 9. Sector cards come from content/industries.
-// One JSON-LD graph per page (breadcrumb only, emitted by Breadcrumbs).
+// One JSON-LD graph per page: CollectionPage + BreadcrumbList. Breadcrumbs does not emit its own.
 // Sector copy is approved in each MDX file (copyStatus) against the commercial catalogue.
 
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -10,6 +10,7 @@ import IndustryCard from "@/components/IndustryCard";
 import CTASection from "@/components/CTASection";
 import { getIndustries } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
+import { breadcrumb, buildSchemaGraph, pageNode } from "@/lib/schema";
 
 const PATH = "/industries";
 
@@ -25,6 +26,17 @@ const BREADCRUMBS = [
   { name: "Home", path: "/" },
   { name: "Industries", path: PATH },
 ];
+
+// Hub graph: a CollectionPage plus the breadcrumb, in one graph.
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "CollectionPage",
+    name: "AI services by sector",
+    description: String(metadata.description),
+    path: PATH,
+  }),
+  breadcrumb(BREADCRUMBS),
+]);
 
 // Scope wording only, no prices. Prices are shown on each sector page from content/pricing.json.
 const SERVICE_OVERVIEW = [
@@ -60,8 +72,12 @@ export default function IndustriesPage() {
 
   return (
     <div className="bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <div className="max-w-content mx-auto px-gutter pt-6">
-        <Breadcrumbs items={BREADCRUMBS} />
+        <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       </div>
 
       <Hero

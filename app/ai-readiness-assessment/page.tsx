@@ -12,9 +12,9 @@ import {
 const PATH = "/ai-readiness-assessment";
 
 export const metadata = buildMetadata({
-  title: "AI Readiness Assessment",
+  title: "Free AI Readiness Assessment",
   description:
-    "Answer six quick questions to see how ready your organisation is for AI. Free, takes about 3 minutes, and no email is needed to see your score.",
+    "Score your organisation's AI readiness in 3 minutes \u2014 tools, policy, data privacy and workflows. Instant results, no email required.",
   path: PATH,
 });
 
@@ -42,7 +42,7 @@ export default function AIReadinessAssessmentPage() {
       />
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
-        heading="AI readiness assessment"
+        heading="How AI-ready is your organisation?"
         subheading="3 minutes, no email required to see your score"
         primaryLabel="Start the assessment"
         primaryHref="#assessment"

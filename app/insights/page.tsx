@@ -1,10 +1,10 @@
-﻿import Breadcrumbs from "@/components/Breadcrumbs";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
 import InsightListCard from "@/components/InsightListCard";
 import ContentEmptyState from "@/components/ContentEmptyState";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { buildSchemaGraph, breadcrumb } from "@/lib/schema";
+import { buildSchemaGraph, breadcrumb, pageNode } from "@/lib/schema";
 import { getInsights, formatDate } from "@/lib/content";
 
 const PATH = "/insights";
@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   title: "AI Insights for Kenyan Organisations | Tulip Partners",
   exactTitle: true,
   description:
-    "Practical guides on AI strategy, adoption and governance for Kenyan SMEs, NGOs and institutions.",
+    "Practical guides on AI strategy, adoption, governance and ODPC compliance \u2014 written for Kenyan SMEs, NGOs and institutions.",
   path: PATH,
 });
 
@@ -22,7 +22,15 @@ const BREADCRUMBS = [
   { name: "Insights", path: PATH },
 ];
 
-const schema = buildSchemaGraph([breadcrumb(BREADCRUMBS)]);
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "CollectionPage",
+    name: "Insights and guides",
+    description: String(metadata.description),
+    path: PATH,
+  }),
+  breadcrumb(BREADCRUMBS),
+]);
 
 const EMPTY_HEADING = "Insights coming soon";
 const EMPTY_BODY =

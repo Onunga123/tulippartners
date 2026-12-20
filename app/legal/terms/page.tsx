@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import LegalPage from "@/components/LegalPage";
 import { buildMetadata } from "@/lib/seo";
 
@@ -26,7 +26,7 @@ export default function TermsPage() {
       <h2>1. About the site</h2>
       <p>
         This website is run by Tulip Partners Limited, a company registered in
-        Kenya (registration number: [to be confirmed]). The content on the
+        Kenya. The content on the
         site is general information. It is not professional, legal or
         financial advice, and you should not rely on it as a substitute for
         advice on your own situation.

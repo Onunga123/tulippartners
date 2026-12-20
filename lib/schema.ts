@@ -1,10 +1,46 @@
 // lib/schema.ts
-// JSON-LD schema builder per Addendum §1 and PRD §7 (new implementation details, item 2).
-// Single Organization node (@id: #org) referenced everywhere else — never duplicated.
+// JSON-LD schema builder per Addendum section 1 and PRD section 7.
+// Single Organization node (@id: #org) referenced everywhere else, never duplicated.
+// Only the root layout renders orgNode(). Other pages reference it with orgRef().
 
+import team from "@/content/team.json";
 import { canonicalOrigin } from "@/lib/seo";
 
 const SITE_URL = canonicalOrigin();
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@tulippartners.co.ke";
+const PHONE_DIGITS = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
+const TELEPHONE = PHONE_DIGITS ? `+${PHONE_DIGITS}` : undefined;
+
+// Approved public address. No coordinates and no registration number are published.
+const ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: "Brookside Drive",
+  addressLocality: "Westlands",
+  addressRegion: "Nairobi",
+  addressCountry: "KE",
+};
+
+// Profiles of a co-founder, used until company profiles exist.
+const OWNER_LINKEDIN = team.members.find((m) => m.slug === "christopher-onunga")?.linkedin;
+const SAME_AS = ["https://x.com/OnungaC", ...(OWNER_LINKEDIN ? [OWNER_LINKEDIN] : [])];
+
+/** Absolute canonical URL for a site path. The home page is the bare origin. */
+export function absoluteUrl(path: string): string {
+  if (!path || path === "/") return SITE_URL;
+  return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
+/** WebSite node, emitted once by the root layout. No SearchAction: the site has no search. */
+export function websiteNode() {
+  return {
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: "Tulip Partners Limited",
+    url: SITE_URL,
+    inLanguage: "en",
+    publisher: { "@id": `${SITE_URL}/#org` },
+  };
+}
 
 /**
  * The single Organization node for the entire site.
@@ -18,11 +54,14 @@ export function orgNode() {
     name: "Tulip Partners Limited",
     legalName: "Tulip Partners Limited",
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.svg`,
+    logo: `${SITE_URL}/logo.png`,
+    sameAs: SAME_AS,
+    address: ADDRESS,
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer service",
-      email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@tulippartners.co.ke",
+      email: CONTACT_EMAIL,
+      ...(TELEPHONE ? { telephone: TELEPHONE } : {}),
     },
   };
 }
@@ -40,12 +79,12 @@ export function breadcrumb(items: { name: string; path: string }[]) {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: `${SITE_URL}${item.path}`,
+      item: absoluteUrl(item.path),
     })),
   };
 }
 
-/** FAQPage schema — reads from the same source as visible FAQ text (single source of truth). */
+/** FAQPage schema. Reads from the same source as the visible FAQ text (single source of truth). */
 export function faqSchema(faqs: { question: string; answer: string }[]) {
   return {
     "@type": "FAQPage",
@@ -61,9 +100,9 @@ export function faqSchema(faqs: { question: string; answer: string }[]) {
 }
 
 /**
- * Service schema for the four service pages (Addendum §1): provider -> #org,
+ * Service schema for the four service pages (Addendum section 1): provider -> #org,
  * areaServed Kenya, serviceType, and hasOfferCatalog listing the deliverables.
- * The @id lets other pages (e.g. the home ItemList) reference this node.
+ * The @id lets other pages (for example the home ItemList) reference this node.
  */
 export function serviceNode(params: {
   name: string;
@@ -72,7 +111,7 @@ export function serviceNode(params: {
   serviceType: string;
   deliverables: string[];
 }) {
-  const url = `${SITE_URL}${params.path}`;
+  const url = absoluteUrl(params.path);
   return {
     "@type": "Service",
     "@id": `${url}#service`,
@@ -94,15 +133,116 @@ export function serviceNode(params: {
 }
 
 /**
- * Wraps one or more schema nodes into a single JSON-LD graph array.
- * Every page should emit exactly one <script type="application/ld+json"> using this.
+ * A bookable session on /workshops, described as a Service with a price in KES.
+ * Sessions are booked by arrangement, so availability is MadeToOrder.
  */
+export function sessionServiceNode(params: {
+  key: string;
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  price: number;
+}) {
+  const url = absoluteUrl(params.path);
+  return {
+    "@type": "Service",
+    "@id": `${url}#${params.key}`,
+    name: params.name,
+    description: params.description,
+    url,
+    serviceType: params.serviceType,
+    provider: orgRef(),
+    areaServed: "Kenya",
+    offers: {
+      "@type": "Offer",
+      price: String(params.price),
+      priceCurrency: "KES",
+      availability: "https://schema.org/MadeToOrder",
+      url,
+    },
+  };
+}
+
+/** WebPage, CollectionPage or ContactPage node, linked to the site and optionally to #org. */
+export function pageNode(params: {
+  type: "WebPage" | "CollectionPage" | "ContactPage";
+  name: string;
+  description: string;
+  path: string;
+  aboutOrg?: boolean;
+  mainEntityId?: string;
+}) {
+  const url = absoluteUrl(params.path);
+  return {
+    "@type": params.type,
+    "@id": `${url}#webpage`,
+    name: params.name,
+    description: params.description,
+    url,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(params.aboutOrg ? { about: orgRef() } : {}),
+    ...(params.mainEntityId ? { mainEntity: { "@id": params.mainEntityId } } : {}),
+  };
+}
+
+/** ItemList of existing nodes (services, people), each listed by @id with a name and URL. */
+export function itemListNode(params: {
+  name: string;
+  path: string;
+  items: { type: string; id: string; name: string; url: string }[];
+}) {
+  return {
+    "@type": "ItemList",
+    "@id": `${absoluteUrl(params.path)}#itemlist`,
+    name: params.name,
+    itemListElement: params.items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: { "@type": item.type, "@id": item.id, name: item.name, url: item.url },
+    })),
+  };
+}
+
+/**
+ * The single LocalBusiness node for the site. It lives on /contact only.
+ * No coordinates are published. Hours are all day, every day.
+ */
+export function localBusinessNode() {
+  return {
+    "@type": "LocalBusiness",
+    "@id": `${SITE_URL}/#localbusiness`,
+    name: "Tulip Partners Limited",
+    url: SITE_URL,
+    image: `${SITE_URL}/logo.png`,
+    parentOrganization: orgRef(),
+    address: ADDRESS,
+    areaServed: "Kenya",
+    priceRange: "KES",
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "23:59",
+    },
+    ...(TELEPHONE ? { telephone: TELEPHONE } : {}),
+  };
+}
+
 export function webApplicationNode(params: {
   name: string;
   description: string;
   path: string;
 }) {
-  const url = `${SITE_URL}${params.path}`;
+  const url = absoluteUrl(params.path);
   return {
     "@type": "WebApplication",
     "@id": `${url}#webapp`,
@@ -121,6 +261,7 @@ export function webApplicationNode(params: {
     provider: orgRef(),
   };
 }
+
 export function personNode(params: {
   slug: string;
   name: string;
@@ -148,7 +289,7 @@ export function aboutPageNode(params: {
   description: string;
   path: string;
 }) {
-  const url = `${SITE_URL}${params.path}`;
+  const url = absoluteUrl(params.path);
   return {
     "@type": "AboutPage",
     "@id": `${url}#aboutpage`,
@@ -158,6 +299,7 @@ export function aboutPageNode(params: {
     about: orgRef(),
   };
 }
+
 export function articleNode(params: {
   type: "Article" | "BlogPosting";
   headline: string;
@@ -166,7 +308,7 @@ export function articleNode(params: {
   datePublished: string;
   image?: string;
 }) {
-  const url = `${SITE_URL}${params.path}`;
+  const url = absoluteUrl(params.path);
   return {
     "@type": params.type,
     "@id": `${url}#article`,
@@ -181,6 +323,11 @@ export function articleNode(params: {
     ...(params.image ? { image: [params.image] } : {}),
   };
 }
+
+/**
+ * Wraps one or more schema nodes into a single JSON-LD graph.
+ * Every page emits exactly one page graph using this, next to the layout graph.
+ */
 export function buildSchemaGraph(nodes: object[]) {
   return {
     "@context": "https://schema.org",

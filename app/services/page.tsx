@@ -1,6 +1,6 @@
-﻿// app/services/page.tsx
+// app/services/page.tsx
 // Services hub per Build Spec §4.2: H1 + short intro -> four ServiceCards -> ProcessSteps -> CTASection.
-// Metadata per PRD Appendix A. No schema graph here: Addendum §1 does not list the hub (Module 10 decides).
+// Metadata per PRD Appendix A. One JSON-LD graph: a CollectionPage (Addendum section 1, hubs).
 
 import Hero from "@/components/Hero";
 import SectionHeading from "@/components/SectionHeading";
@@ -8,6 +8,7 @@ import ServiceCard from "@/components/ServiceCard";
 import ProcessSteps from "@/components/ProcessSteps";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
+import { buildSchemaGraph, pageNode } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "AI Consulting Services in Kenya",
@@ -16,9 +17,22 @@ export const metadata = buildMetadata({
   path: "/services",
 });
 
+// Hub graph: one CollectionPage node. The layout block carries Organization and WebSite.
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "CollectionPage",
+    name: "AI consulting services",
+    description: String(metadata.description),
+    path: "/services",
+  }),
+]);
 export default function ServicesPage() {
   return (
     <div className="bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <Hero
         heading="AI consulting services, end to end"
         subheading="Four services, one partner: AI strategy, training, implementation and governance for Kenyan organisations. Pick the one you need now, or start with a free briefing and we will help you choose."

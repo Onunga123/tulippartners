@@ -1,9 +1,9 @@
-﻿// app/industries/[slug]/page.tsx
+// app/industries/[slug]/page.tsx
 // Sector pages for /industries/ngos-development and /industries/smes (PRD Module 9).
 // Static: only the slugs in content/industries are built; anything else is a 404.
 // Prices come only from content/pricing.json through PriceTable. Sector copy status
 // is the copyStatus field in each MDX file.
-// One JSON-LD graph per page: FAQPage + BreadcrumbList. The layout already emits
+// One JSON-LD graph per page: WebPage + FAQPage + BreadcrumbList. The layout already emits
 // Organization and WebSite, so no orgNode here.
 
 import type { Metadata } from "next";
@@ -18,7 +18,7 @@ import FAQAccordion, { getFaqs } from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
 import { getIndustries, getIndustryBySlug } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { breadcrumb, buildSchemaGraph, faqSchema } from "@/lib/schema";
+import { breadcrumb, buildSchemaGraph, faqSchema, pageNode } from "@/lib/schema";
 
 export const dynamicParams = false;
 
@@ -55,6 +55,12 @@ export default async function IndustryPage({ params }: PageProps) {
   ];
 
   const schema = buildSchemaGraph([
+    pageNode({
+      type: "WebPage",
+      name: industry.heading,
+      description: industry.metaDescription,
+      path,
+    }),
     faqSchema(getFaqs(industry.slug)),
     breadcrumb(breadcrumbs),
   ]);

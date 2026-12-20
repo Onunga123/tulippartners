@@ -1,4 +1,4 @@
-﻿// app/services/ai-governance/page.tsx
+// app/services/ai-governance/page.tsx
 // AI Governance service page per Build Spec §4.6 and PRD Appendix B §4.
 // One JSON-LD graph (Service + FAQPage + BreadcrumbList) per Addendum §1.
 // Uses the default firm-wide ProcessSteps: Appendix B gives no governance-specific steps.
@@ -22,7 +22,7 @@ import {
 
 const PATH = "/services/ai-governance";
 const DESCRIPTION =
-  "Internal AI policies and a review of AI-related personal-data practices against the Kenya Data Protection Act and published ODPC guidance. This is not ODPC registration and does not guarantee compliance.";
+  "AI policies and a review of AI data practices against the Kenya Data Protection Act and ODPC guidance. Not ODPC registration or a compliance guarantee.";
 
 export const metadata = buildMetadata({
   title: "AI Governance & Compliance Consulting in Kenya",

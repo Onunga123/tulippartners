@@ -1,18 +1,19 @@
-﻿import Breadcrumbs from "@/components/Breadcrumbs";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
 import TeamCard, { type TeamMember } from "@/components/TeamCard";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { buildSchemaGraph, breadcrumb, personNode } from "@/lib/schema";
+import { absoluteUrl, buildSchemaGraph, breadcrumb, itemListNode, personNode } from "@/lib/schema";
 import team from "@/content/team.json";
 
 const PATH = "/team";
 const members = team.members as TeamMember[];
 
 export const metadata = buildMetadata({
-  title: "Our Team",
+  title: "Our Team | Tulip Partners Limited",
+  exactTitle: true,
   description:
-    "Meet the engineers, researchers, and AI strategists helping East African organisations move from AI curiosity to practical execution.",
+    "The people behind Tulip Partners \u2014 technical, research and sector credentials across AI strategy, training and governance.",
   path: PATH,
 });
 
@@ -32,6 +33,16 @@ const schema = buildSchemaGraph([
       photo: m.photo,
     }),
   ),
+  itemListNode({
+    name: "Tulip Partners team",
+    path: PATH,
+    items: members.map((m) => ({
+      type: "Person",
+      id: `${absoluteUrl(PATH)}#${m.slug}`,
+      name: m.name,
+      url: `${absoluteUrl(PATH)}#${m.slug}`,
+    })),
+  }),
   breadcrumb(BREADCRUMBS),
 ]);
 
@@ -44,7 +55,7 @@ export default function TeamPage() {
       />
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
-        heading="Meet the team"
+        heading="The Tulip Partners team"
         subheading="The researchers and engineers behind Tulip Partners, turning AI strategy into working systems."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"

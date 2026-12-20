@@ -1,10 +1,10 @@
-﻿import Breadcrumbs from "@/components/Breadcrumbs";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
 import CaseStudyListCard from "@/components/CaseStudyListCard";
 import ContentEmptyState from "@/components/ContentEmptyState";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { buildSchemaGraph, breadcrumb } from "@/lib/schema";
+import { buildSchemaGraph, breadcrumb, pageNode } from "@/lib/schema";
 import { getCaseStudies } from "@/lib/content";
 
 const PATH = "/case-studies";
@@ -22,7 +22,15 @@ const BREADCRUMBS = [
   { name: "Case studies", path: PATH },
 ];
 
-const schema = buildSchemaGraph([breadcrumb(BREADCRUMBS)]);
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "CollectionPage",
+    name: "AI consulting case studies",
+    description: String(metadata.description),
+    path: PATH,
+  }),
+  breadcrumb(BREADCRUMBS),
+]);
 
 const EMPTY_HEADING = "Case studies coming soon";
 const EMPTY_BODY =

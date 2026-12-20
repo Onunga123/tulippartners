@@ -1,7 +1,6 @@
-﻿// components/Hero.tsx
+// components/Hero.tsx
 // Home hero per Build Spec §4.1: H1 + subhead + one PrimaryCTA + trust line.
 // H1 wording per PRD Appendix A; the remainder of the positioning statement is the subhead.
-// The registration number is added to the trust line once B8 is delivered.
 // Service pages reuse this hero and pass trustLine="" to omit the trust line.
 
 import PrimaryCTA from "@/components/PrimaryCTA";

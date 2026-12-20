@@ -1,4 +1,4 @@
-﻿// app/contact/page.tsx
+// app/contact/page.tsx
 // Contact per Build Spec 4.16: H1 -> 3-line expectation-setting -> BookingWidget
 // (session pre-selectable via ?session=) -> ContactForm -> contact block.
 // No map embed at launch. Legal links live in the footer only.
@@ -11,6 +11,7 @@ import ContactForm from "@/components/ContactForm";
 import SectionHeading from "@/components/SectionHeading";
 import { resolveContactIntro } from "@/lib/contactSession";
 import { buildMetadata } from "@/lib/seo";
+import { buildSchemaGraph, localBusinessNode, pageNode } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "Book a Free AI Briefing",
@@ -18,6 +19,19 @@ export const metadata = buildMetadata({
     "Book a free 90-minute executive briefing with Tulip Partners, or send an enquiry. WhatsApp, phone and email are also available.",
   path: "/contact",
 });
+
+// Contact graph per Addendum section 1: a ContactPage plus the single LocalBusiness node.
+const business = localBusinessNode();
+const schema = buildSchemaGraph([
+  pageNode({
+    type: "ContactPage",
+    name: "Contact Tulip Partners",
+    description: String(metadata.description),
+    path: "/contact",
+    mainEntityId: business["@id"],
+  }),
+  business,
+]);
 
 interface ContactPageProps {
   searchParams: Promise<{ session?: string | string[] }>;
@@ -35,6 +49,10 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
 
   return (
     <div className="bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <div className="flex min-w-0 flex-col gap-4">

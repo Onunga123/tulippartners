@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -17,6 +17,18 @@ export function generateStaticParams() {
   return members.map((m) => ({ slug: m.slug }));
 }
 
+function metaTitle(member: TeamMember): string {
+  const withRole = `${member.name}, ${member.role}`;
+  // Titles stay within 60 characters including the site name suffix.
+  return withRole.length + " | Tulip Partners".length <= 60 ? withRole : member.name;
+}
+
+function metaDescription(member: TeamMember): string {
+  // First sentence of the card, kept within 155 characters.
+  const first = member.card.split(". ")[0].replace(/\.$/, "") + ".";
+  return first.length <= 155 ? first : first.slice(0, 152).trimEnd() + "...";
+}
+
 type PageProps = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({
@@ -26,8 +38,8 @@ export async function generateMetadata({
   const member = members.find((m) => m.slug === slug);
   if (!member) return {};
   return buildMetadata({
-    title: `${member.name}, ${member.role}`,
-    description: member.card,
+    title: metaTitle(member),
+    description: metaDescription(member),
     path: `/team/${member.slug}`,
   });
 }
