@@ -22,8 +22,8 @@
   --color-error: #B3261E;
 
   /* Type scale */
-  --text-display: 2.5rem;
-  --text-h2: 2rem;
+  --text-display: clamp(1.875rem, 1rem + 3.4vw, 2.5rem);
+  --text-h2: clamp(1.5rem, 1rem + 2.2vw, 2rem);
   --text-h3: 1.5rem;
   --text-body: 1rem;
   --text-small: 0.875rem;
@@ -47,4 +47,13 @@
 
 :root {
   color-scheme: light;
+}
+
+/* Visible keyboard focus for every interactive element. Zero specificity
+   (:where) so components that define their own ring still win. */
+@layer base {
+  :where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 3px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
 }
