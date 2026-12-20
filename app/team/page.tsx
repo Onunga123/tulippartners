@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   title: "Our Team | Tulip Partners Limited",
   exactTitle: true,
   description:
-    "The people behind Tulip Partners \u2014 technical, research and sector credentials across AI strategy, training and governance.",
+    "The people behind Tulip Partners: technical, research and sector credentials across AI strategy, training and governance.",
   path: PATH,
 });
 

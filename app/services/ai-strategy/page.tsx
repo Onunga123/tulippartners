@@ -96,7 +96,7 @@ export default function AIStrategyPage() {
 
       <Hero
         heading="AI strategy consulting in Kenya"
-        subheading="Most organisations don't need more AI tools — they need a decision. We help you choose where AI genuinely pays off, in plain language, with a board-ready output."
+        subheading="Most organisations don't need more AI tools. They need a decision. We help you choose where AI genuinely pays off, in plain language, with a board-ready output."
         trustLine=""
       />
 
@@ -123,7 +123,7 @@ export default function AIStrategyPage() {
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">
           <p className="max-w-prose text-body text-neutral-900">
-            Strategy without governance is risk — most clients pair these.{" "}
+            Strategy without governance is risk. Most clients pair these.{" "}
             <Link
               href="/services/ai-governance"
               className="font-semibold text-brand-600 hover:text-brand-700"

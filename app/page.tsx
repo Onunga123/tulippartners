@@ -17,7 +17,7 @@ import { absoluteUrl, buildSchemaGraph, itemListNode, pageNode } from "@/lib/sch
 export const metadata = buildMetadata({
   title: "AI Strategy, Training & Governance Consultancy in Kenya | Tulip Partners",
   description:
-    "Tulip Partners helps Kenyan SMEs, NGOs and institutions adopt AI \u2014 with strategy, skills, working systems and compliance. Book a free executive briefing.",
+    "Tulip Partners helps Kenyan SMEs, NGOs and institutions adopt AI with strategy, skills, working systems and compliance. Book a free executive briefing.",
   path: "/",
   exactTitle: true,
 });

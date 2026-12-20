@@ -9,7 +9,7 @@ import { buildSchemaGraph, breadcrumb, aboutPageNode } from "@/lib/schema";
 const PATH = "/about";
 const TITLE = "About Tulip Partners | AI Consultancy in Kenya";
 const DESCRIPTION =
-  "Why we exist: bridging the gap between AI hype and practical operations \u2014 plain language, compliance-first, human-centred. Meet the firm.";
+  "Why we exist: bridging the gap between AI hype and practical operations. Plain language, compliance-first, human-centred. Meet the firm.";
 
 export const metadata = buildMetadata({
   title: TITLE,

@@ -46,7 +46,7 @@ interface BuildMetadataParams {
 
 /**
  * Builds a Next.js Metadata object with canonical URL, OG, and Twitter card data.
- * Title pattern: "[Page keyword] | Tulip Partners" — pass just the keyword part,
+ * Title pattern: "[Page keyword] | Tulip Partners". Pass just the keyword part,
  * this function appends the suffix.
  */
 export function buildMetadata({

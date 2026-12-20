@@ -28,7 +28,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-small text-neutral-600">
-              We turn AI ambition into working systems — strategy, skills,
+              We turn AI ambition into working systems: strategy, skills,
               implementation and governance for Kenyan organisations.
             </p>
             <address className="not-italic text-small text-neutral-600 flex flex-col gap-1">
@@ -121,14 +121,14 @@ export default function Footer() {
         <div className="mt-section-sm pt-6 max-md:pb-20 border-t border-neutral-300 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-small text-neutral-600">
             © {year} Tulip Partners Limited ·{" "}
-            <Link href="/legal/privacy-policy" className="hover:text-brand-600">
+            <Link href="/legal/privacy-policy" className="inline-block py-2 max-md:py-3.5 hover:text-brand-600">
               Privacy Policy
             </Link>
             {" · "}
-            <Link href="/legal/terms" className="hover:text-brand-600">Terms</Link>
+            <Link href="/legal/terms" className="inline-block py-2 max-md:py-3.5 hover:text-brand-600">Terms</Link>
           </p>
           <p className="text-small text-neutral-600">
-            Tulip Partners Limited — Registered in Kenya · Open 24/7
+            Tulip Partners Limited, registered in Kenya · Open 24/7
           </p>
         </div>
       </div>

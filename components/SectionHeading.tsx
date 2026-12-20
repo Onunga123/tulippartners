@@ -1,7 +1,7 @@
 ﻿// components/SectionHeading.tsx
 // Reusable section heading per Build Spec §6: eyebrow + H2 + one-line sub.
 // Used across most page sections for consistent heading structure (a11y: one H1 per page,
-// this component is always H2 or lower — see Addendum §3).
+// this component is always H2 or lower, see Addendum §3).
 
 interface SectionHeadingProps {
   eyebrow?: string;

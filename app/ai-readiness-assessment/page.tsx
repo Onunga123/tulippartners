@@ -14,7 +14,7 @@ const PATH = "/ai-readiness-assessment";
 export const metadata = buildMetadata({
   title: "Free AI Readiness Assessment",
   description:
-    "Score your organisation's AI readiness in 3 minutes \u2014 tools, policy, data privacy and workflows. Instant results, no email required.",
+    "Score your organisation's AI readiness in 3 minutes: tools, policy, data privacy and workflows. Instant results, no email required.",
   path: PATH,
 });
 

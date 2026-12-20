@@ -22,7 +22,7 @@ import {
 
 const PATH = "/services/ai-implementation";
 const DESCRIPTION =
-  "We deploy AI into your real workflows — automations, internal agents, system integrations. Book a free executive briefing.";
+  "We deploy AI into your real workflows: automations, internal agents, system integrations. Book a free executive briefing.";
 
 export const metadata = buildMetadata({
   title: "AI Implementation & Automation Consulting in Kenya",

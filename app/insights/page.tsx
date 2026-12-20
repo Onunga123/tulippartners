@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   title: "AI Insights for Kenyan Organisations | Tulip Partners",
   exactTitle: true,
   description:
-    "Practical guides on AI strategy, adoption, governance and ODPC compliance \u2014 written for Kenyan SMEs, NGOs and institutions.",
+    "Practical guides on AI strategy, adoption, governance and ODPC compliance, written for Kenyan SMEs, NGOs and institutions.",
   path: PATH,
 });
 
@@ -34,7 +34,7 @@ const schema = buildSchemaGraph([
 
 const EMPTY_HEADING = "Insights coming soon";
 const EMPTY_BODY =
-  "Our first practical guides on AI strategy, training and governance are being written now. Check back soon \u2014 or try the 3-minute AI readiness assessment.";
+  "Our first practical guides on AI strategy, training and governance are being written now. Check back soon, or try the 3-minute AI readiness assessment.";
 
 export default function InsightsPage() {
   const posts = getInsights();

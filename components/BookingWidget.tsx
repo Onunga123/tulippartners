@@ -14,7 +14,7 @@ const NAMESPACE = "booking";
 const LOAD_TIMEOUT_MS = 5000;
 const DEFAULT_SESSION_KEY = "executive-briefing";
 function iframeTitle(sessionName: string): string {
-  return `Booking calendar \u2014 ${sessionName}`;
+  return `Booking calendar: ${sessionName}`;
 }
 
 type BookingWidgetProps = {

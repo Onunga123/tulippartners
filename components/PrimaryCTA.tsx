@@ -1,6 +1,6 @@
 ﻿// components/PrimaryCTA.tsx
 // Single reusable CTA button per Build Spec §6.
-// Used on every page — label/destination/location passed as props for analytics.
+// Used on every page. The label, destination and location are passed as props for analytics.
 
 "use client";
 

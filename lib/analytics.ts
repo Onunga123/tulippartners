@@ -12,7 +12,7 @@ declare global {
 
 /**
  * Fires a GA4/GTM event via the dataLayer.
- * Safe to call on the server or before GTM has loaded — it no-ops silently.
+ * Safe to call on the server or before GTM has loaded. It no-ops silently.
  */
 export function track(eventName: string, params?: EventParams): void {
   if (typeof window === "undefined") return;
@@ -25,7 +25,7 @@ export function track(eventName: string, params?: EventParams): void {
   });
 }
 
-// Defined event names per Addendum §2 — use these constants, not raw strings,
+// Defined event names per Addendum §2. Use these constants, not raw strings,
 // to avoid typos causing silent tracking gaps.
 export const ANALYTICS_EVENTS = {
   BOOKING_COMPLETED: "booking_completed",
