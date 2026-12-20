@@ -3,7 +3,7 @@
     { "question": "What does an AI strategy cost?", "answer": "AI Strategy and Governance Development starts at KSh 150,000 per organisation. The AI Readiness and Strategy Assessment starts at KSh 75,000. Larger engagements receive customised quotations." },
     { "question": "How long does it take?", "answer": "The initial workflow audit usually takes one to two weeks. The overall timeline depends on the organisation and agreed scope." },
     { "question": "What do we get at the end, exactly?", "answer": "The assessment provides a written report, prioritised AI opportunities and a practical 90-day roadmap. Strategy development adds a detailed AI strategy, governance framework, usage policy and 12-month roadmap." },
-    { "question": "We already use ChatGPT - do we still need this?", "answer": "Using AI tools is different from having an organisational AI strategy. We help identify valuable opportunities, manage risks and establish a practical adoption roadmap." },
+    { "question": "We already use ChatGPT. Do we still need this?", "answer": "Using AI tools is different from having an organisational AI strategy. We help identify valuable opportunities, manage risks and establish a practical adoption roadmap." },
     { "question": "Do you recommend specific vendors?", "answer": "Yes. Where appropriate, we recommend AI tools and technologies based on your organisation's needs, use cases and budget." },
     { "question": "How does this pair with governance?", "answer": "Strategy identifies where AI can add value; governance establishes how it should be used responsibly. Our strategy and governance service combines both, starting at KSh 150,000 per organisation." }
   ],
@@ -13,7 +13,7 @@
     { "question": "How long does training take?", "answer": "The Three-Day In-Person AI Masterclass runs for three days. For the other training programmes, the format and schedule are agreed with you before training begins." },
     { "question": "What tools do you cover?", "answer": "The published curriculum has seven topics: AI foundations; prompt engineering and advanced LLM usage; AI-powered research; image generation and AI-driven design; AI-powered video creation; productivity and automation; and AI ethics and responsible governance." },
     { "question": "Do participants need accounts or paid subscriptions?", "answer": "Tool accounts and subscriptions depend on the tools selected for the programme. They are not a fixed inclusion. Any account or subscription requirement is confirmed before training." },
-    { "question": "What happens after training - how does it stick?", "answer": "Ongoing support is not included automatically in training. Separate monthly plans are available: AI Advisory at KSh 25,000 per month, AI Adoption Partner at KSh 50,000 per month and Managed AI Support at KSh 100,000 per month." }
+    { "question": "What happens after training, and how does it stick?", "answer": "Ongoing support is not included automatically in training. Separate monthly plans are available: AI Advisory at KSh 25,000 per month, AI Adoption Partner at KSh 50,000 per month and Managed AI Support at KSh 100,000 per month." }
   ],
   "ai-implementation": [
     { "question": "Is our data safe?", "answer": "Data protection depends on the solution, hosting arrangements and third-party services involved. We consider data-handling requirements when agreeing on the use case. We do not offer blanket security or compliance guarantees." },

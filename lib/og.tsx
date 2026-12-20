@@ -3,7 +3,7 @@
 export const OG_SIZE = { width: 1200, height: 630 };
 
 interface OgParams {
-  /** Small label above the title, e.g. "Case study" or "Insights - Strategy". */
+  /** Small label above the title, e.g. "Case study" or "Insights: Strategy". */
   label: string;
   title: string;
   /** One line at the bottom of the image. */

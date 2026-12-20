@@ -19,7 +19,7 @@ export async function GET(
 
   const first = study.results[0];
   return renderOgImage({
-    label: `Case study - ${study.sector}`,
+    label: `Case study: ${study.sector}`,
     title: study.title,
     footer: first ? `${first.value} ${first.label}` : study.clientDescriptor,
   });

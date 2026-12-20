@@ -18,7 +18,7 @@ export async function GET(
   if (!post || post.draft) notFound();
 
   return renderOgImage({
-    label: `Insights - ${post.pillar}`,
+    label: `Insights: ${post.pillar}`,
     title: post.title,
     footer: "Tulip Partners | Kenya",
   });

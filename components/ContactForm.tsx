@@ -15,7 +15,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const SUCCESS_MESSAGE =
   "We have received your enquiry. Expect a reply within one business day.";
-const OFFLINE_LABEL = "You are offline - reconnect to submit";
+const OFFLINE_LABEL = "You are offline. Reconnect to submit";
 
 const SECTOR_OPTIONS = [
   { value: "ngos-development", label: "NGOs & Development" },
@@ -255,8 +255,7 @@ export default function ContactForm({
                 className="font-semibold text-brand-600 underline"
               >
                 {fallbackEmail}
-              </a>{" "}
-              - we reply within one business day.
+              </a>. We reply within one business day.
             </p>
           )}
         </div>
