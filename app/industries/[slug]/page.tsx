@@ -1,8 +1,8 @@
 ﻿// app/industries/[slug]/page.tsx
 // Sector pages for /industries/ngos-development and /industries/smes (PRD Module 9).
 // Static: only the slugs in content/industries are built; anything else is a 404.
-// Prices come only from content/pricing.json through PriceTable. Sector copy is DRAFT
-// pending owner sign-off (copyStatus in each MDX file).
+// Prices come only from content/pricing.json through PriceTable. Sector copy status
+// is the copyStatus field in each MDX file.
 // One JSON-LD graph per page: FAQPage + BreadcrumbList. The layout already emits
 // Organization and WebSite, so no orgNode here.
 

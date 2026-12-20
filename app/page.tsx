@@ -1,7 +1,8 @@
 ﻿// app/page.tsx
 // Home page per Build Spec §4.1. Layout already provides <main id="main-content">,
 // so this page uses a <div> root (no nested <main>).
-// Page metadata and the home schema graph are applied in Module 10.
+// Homepage metadata uses the shared helper so this page has one canonical URL.
+// The home schema graph is emitted by the root layout.
 
 import Hero from "@/components/Hero";
 import LogoStrip, { type Logo } from "@/components/LogoStrip";
@@ -10,6 +11,15 @@ import ProcessSteps from "@/components/ProcessSteps";
 import StatBlock from "@/components/StatBlock";
 import PrimaryCTA from "@/components/PrimaryCTA";
 import CTASection from "@/components/CTASection";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata = buildMetadata({
+  title: "Tulip Partners Limited",
+  description:
+    "AI strategy, training, implementation and governance consultancy in Kenya.",
+  path: "/",
+  exactTitle: true,
+});
 
 // Empty until 3+ real client/partner logos exist; LogoStrip renders nothing below 3.
 const LOGOS: Logo[] = [];
@@ -35,7 +45,7 @@ export default function HomePage() {
             />
             <ServiceCard
               title="Teams that use AI on real work"
-              description="Role-based training built on your own documents, tools and cases."
+              description="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
               href="/services/ai-training"
               serviceName="ai-training"
             />
@@ -47,7 +57,7 @@ export default function HomePage() {
             />
             <ServiceCard
               title="Responsible AI you can defend"
-              description="Internal policy, ODPC alignment and risk controls for your board."
+              description="Internal AI policy and a review against the Data Protection Act and published ODPC guidance. Not a compliance guarantee."
               href="/services/ai-governance"
               serviceName="ai-governance"
             />
@@ -62,8 +72,8 @@ export default function HomePage() {
         heading="What you walk away with"
         stats={[
           { value: "Board-ready AI strategy", label: "Strategy" },
-          { value: "Team trained on your own documents", label: "Training" },
-          { value: "Signed-off AI policy in 2 weeks", label: "Governance" },
+          { value: "Training on the published curriculum", label: "Training" },
+          { value: "AI policy and risk controls", label: "Governance" },
         ]}
       />
 

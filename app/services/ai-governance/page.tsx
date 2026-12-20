@@ -22,7 +22,7 @@ import {
 
 const PATH = "/services/ai-governance";
 const DESCRIPTION =
-  "Internal AI policies, ODPC data-protection alignment and risk controls for responsible AI use. Board-ready in 2 weeks. Book a briefing.";
+  "Internal AI policies and a review of AI-related personal-data practices against the Kenya Data Protection Act and published ODPC guidance. This is not ODPC registration and does not guarantee compliance.";
 
 export const metadata = buildMetadata({
   title: "AI Governance & Compliance Consulting in Kenya",
@@ -38,7 +38,7 @@ const BREADCRUMBS = [
 
 const DELIVERABLES = [
   "Internal AI use policy (staff-facing, in plain language)",
-  "Data-protection alignment review (Kenya DPA and ODPC)",
+  "Review of AI-related personal-data practices against the Kenya Data Protection Act and published ODPC guidance (not ODPC registration, and not a compliance guarantee)",
   "AI risk register, use case by use case",
   "Board and executive briefing pack",
   "Rollout: staff communication and acknowledgment workflow",
@@ -83,7 +83,7 @@ export default function AIGovernancePage() {
 
       <Hero
         heading="AI governance & compliance consulting in Kenya"
-        subheading="Your staff are already using AI. The question isn't whether — it's whether anyone's governing it. We write the policy, align you with the ODPC, and give your board a defensible position."
+        subheading="Your staff may already be using AI. We can help you write an internal AI policy and review personal-data practices against the Data Protection Act and published ODPC guidance. That review does not register you with the ODPC and does not make your use of AI compliant."
         trustLine=""
       />
 

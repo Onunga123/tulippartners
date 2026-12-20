@@ -13,7 +13,9 @@ const sessions: Session[] = sessionsData.sessions;
 const NAMESPACE = "booking";
 const LOAD_TIMEOUT_MS = 5000;
 const DEFAULT_SESSION_KEY = "executive-briefing";
-const IFRAME_TITLE = "Booking calendar \u2014 book a free executive briefing";
+function iframeTitle(sessionName: string): string {
+  return `Booking calendar \u2014 ${sessionName}`;
+}
 
 type BookingWidgetProps = {
   calBase: string;
@@ -76,7 +78,7 @@ export default function BookingWidget({
       if (cancelled || settled) return;
       settled = true;
       if (timer) clearTimeout(timer);
-      findIframe(containerRef.current)?.setAttribute("title", IFRAME_TITLE);
+      findIframe(containerRef.current)?.setAttribute("title", iframeTitle(active.name));
       setStatus("ready");
     };
 
@@ -117,7 +119,7 @@ export default function BookingWidget({
       cancelled = true;
       if (timer) clearTimeout(timer);
     };
-  }, [calBase, active.key]);
+  }, [calBase, active.key, active.name]);
 
   return (
     <section aria-labelledby="booking-heading" className="flex min-w-0 flex-col gap-4">

@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   title: "AI Insights for Kenyan Organisations | Tulip Partners",
   exactTitle: true,
   description:
-    "Practical guides on AI strategy, adoption, governance and ODPC compliance \u2014 written for Kenyan SMEs, NGOs and institutions.",
+    "Practical guides on AI strategy, adoption and governance for Kenyan SMEs, NGOs and institutions.",
   path: PATH,
 });
 

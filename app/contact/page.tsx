@@ -2,14 +2,14 @@
 // Contact per Build Spec 4.16: H1 -> 3-line expectation-setting -> BookingWidget
 // (session pre-selectable via ?session=) -> ContactForm -> contact block.
 // No map embed at launch. Legal links live in the footer only.
-// Copy (expectation lines, title, description) is DRAFT pending owner sign-off.
-// CAL_LINK is read on the server and passed down as a prop (never exposed as a public var).
-// The page is statically rendered: changing CAL_LINK on Vercel needs a redeploy.
+// The heading follows ?session=, including legacy aliases. CAL_LINK is read on the
+// server and passed down as a prop (never exposed as a public var).
 
 import { Suspense } from "react";
 import BookingWidget from "@/components/BookingWidget";
 import ContactForm from "@/components/ContactForm";
 import SectionHeading from "@/components/SectionHeading";
+import { resolveContactIntro } from "@/lib/contactSession";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -19,7 +19,14 @@ export const metadata = buildMetadata({
   path: "/contact",
 });
 
-export default function ContactPage() {
+interface ContactPageProps {
+  searchParams: Promise<{ session?: string | string[] }>;
+}
+
+export default async function ContactPage({ searchParams }: ContactPageProps) {
+  const params = await searchParams;
+  const requested = Array.isArray(params.session) ? params.session[0] : params.session;
+  const intro = resolveContactIntro(requested);
   const calBase = process.env.CAL_LINK ?? "";
   const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
   const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
@@ -32,18 +39,9 @@ export default function ContactPage() {
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <div className="flex min-w-0 flex-col gap-4">
             <h1 className="max-w-prose text-display font-semibold text-neutral-900">
-              Book a free 90-minute executive briefing
+              {intro.heading}
             </h1>
-            <ul className="flex max-w-prose flex-col gap-2 text-body text-neutral-600">
-              <li>
-                In 90 minutes we look at where AI can help your organisation and what to do
-                first.
-              </li>
-              <li>
-                It is for executives and senior leaders in SMEs, NGOs and public institutions.
-              </li>
-              <li>It is free, with no obligation.</li>
-            </ul>
+            <p className="max-w-prose text-body text-neutral-600">{intro.description}</p>
           </div>
 
           <Suspense

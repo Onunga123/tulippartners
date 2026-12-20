@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { orgNode, buildSchemaGraph } from "@/lib/schema";
+import { canonicalOrigin } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,6 +19,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(canonicalOrigin()),
   title: "Tulip Partners Limited",
   description:
     "AI strategy, training, implementation and governance consultancy in Kenya.",
@@ -31,7 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     {
       "@type": "WebSite",
       name: "Tulip Partners Limited",
-      url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+      url: canonicalOrigin(),
     },
   ]);
 

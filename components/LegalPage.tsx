@@ -26,10 +26,7 @@ export default function LegalPage({ title, path, children }: LegalPageProps) {
             className="max-w-prose rounded-lg border border-neutral-300 bg-white p-5"
           >
             <p className="text-body text-neutral-900">
-              <strong>DRAFT, pending legal review.</strong> This page is a
-              working draft and is not yet in force. It will be finalised once
-              our registration details, our Office of the Data Protection
-              Commissioner (ODPC) status and a legal review are complete.
+              DRAFT FOR REVIEW: This document is undergoing review and is not yet the final approved version of Tulip Partners&apos; legal terms or privacy policy.
             </p>
           </div>
 

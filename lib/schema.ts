@@ -2,7 +2,9 @@
 // JSON-LD schema builder per Addendum §1 and PRD §7 (new implementation details, item 2).
 // Single Organization node (@id: #org) referenced everywhere else — never duplicated.
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+import { canonicalOrigin } from "@/lib/seo";
+
+const SITE_URL = canonicalOrigin();
 
 /**
  * The single Organization node for the entire site.

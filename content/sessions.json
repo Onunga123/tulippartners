@@ -1,10 +1,11 @@
 {
-  "_note": "Single source for /workshops cards, ?session= values and Cal.com mapping. aliases lists older keys that still resolve to the entry, so existing booking links keep working. listedOnWorkshops controls whether /workshops shows a card for the entry. Keys and Cal.com slugs differ on purpose until the Cal.com events are renamed: ai-opportunity-workshop maps to slug team-workshop and implementation-sprint maps to slug readiness-policy-sprint. custom has no Cal.com event and falls back to the default briefing. Audience and deliverable copy is DRAFT pending B7 sign-off.",
+  "_note": "Single source for /workshops cards, ?session= values and Cal.com mapping. aliases lists older keys that still resolve to the entry, so existing booking links keep working. listedOnWorkshops controls whether /workshops shows a card for the entry. Keys and Cal.com slugs differ on purpose until the Cal.com events are renamed in the Cal.com account: ai-opportunity-workshop maps to slug team-workshop and implementation-sprint maps to slug readiness-policy-sprint. custom has no Cal.com event and falls back to the default briefing.",
   "sessions": [
     {
       "key": "executive-briefing",
-      "name": "Executive Briefing",
+      "name": "Free Executive AI Briefing",
       "duration": "90 minutes",
+      "description": "A complimentary executive session introducing practical AI opportunities, organisational considerations and the next steps for responsible AI adoption.",
       "audience": "Executives and senior leaders deciding where AI fits in their organisation.",
       "deliverable": "A clear view of your AI opportunities and risks, and a recommended next step.",
       "priceLabel": "Free",
@@ -18,10 +19,11 @@
     {
       "key": "ai-opportunity-workshop",
       "name": "AI Opportunity Workshop",
-      "duration": "1 day",
+      "duration": "One day",
+      "description": "A focused, one-day workshop to identify priority business processes, explore practical AI use cases and develop initial recommendations for your organisation.",
       "audience": "Organisations that want to find where AI can help, with up to 15 participants.",
       "deliverable": "An overview of AI opportunities relevant to your organisation, the priority business processes, a shortlist of potential AI use cases, and initial recommendations and next steps.",
-      "priceLabel": "KSh 75,000",
+      "priceLabel": "KSh 75,000 per organisation",
       "priceNote": "Fixed fee per organisation, covering up to 15 participants.",
       "scopingNote": null,
       "ctaLabel": "Book this workshop",

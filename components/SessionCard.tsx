@@ -12,6 +12,7 @@ export interface SessionCardData {
   key: string;
   name: string;
   duration: string;
+  description?: string;
   audience: string;
   deliverable: string;
   priceLabel: string | null;
@@ -54,14 +55,23 @@ export default function SessionCard({ session }: SessionCardProps) {
           <dt className="font-semibold text-neutral-900">Duration</dt>
           <dd className="text-neutral-600">{session.duration}</dd>
         </div>
-        <div className="flex min-w-0 flex-col gap-1">
-          <dt className="font-semibold text-neutral-900">Who it is for</dt>
-          <dd className="text-neutral-600">{session.audience}</dd>
-        </div>
-        <div className="flex min-w-0 flex-col gap-1">
-          <dt className="font-semibold text-neutral-900">What you get</dt>
-          <dd className="text-neutral-600">{session.deliverable}</dd>
-        </div>
+        {session.description ? (
+          <div className="flex min-w-0 flex-col gap-1">
+            <dt className="font-semibold text-neutral-900">Description</dt>
+            <dd className="text-neutral-600">{session.description}</dd>
+          </div>
+        ) : (
+          <>
+            <div className="flex min-w-0 flex-col gap-1">
+              <dt className="font-semibold text-neutral-900">Who it is for</dt>
+              <dd className="text-neutral-600">{session.audience}</dd>
+            </div>
+            <div className="flex min-w-0 flex-col gap-1">
+              <dt className="font-semibold text-neutral-900">What you get</dt>
+              <dd className="text-neutral-600">{session.deliverable}</dd>
+            </div>
+          </>
+        )}
       </dl>
 
       <Link

@@ -1,7 +1,7 @@
 ﻿// app/industries/page.tsx
 // Industries hub per Build Spec and PRD Module 9. Sector cards come from content/industries.
 // One JSON-LD graph per page (breadcrumb only, emitted by Breadcrumbs).
-// Sector copy is DRAFT pending owner sign-off (see copyStatus in each MDX file).
+// Sector copy is approved in each MDX file (copyStatus) against the commercial catalogue.
 
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";

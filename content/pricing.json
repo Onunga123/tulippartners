@@ -30,7 +30,7 @@
         },
         {
           "id": "in-person-masterclass",
-          "name": "Three-day in-person AI Masterclass",
+          "name": "Three-Day In-Person AI Masterclass",
           "qualifier": "fixed",
           "amount": 35000,
           "unit": "per participant",
@@ -61,7 +61,7 @@
           "condition": null,
           "scope": null,
           "positioning": null,
-          "note": "Cohort discounts are negotiated. Donor-funded programmes may receive custom quotations.",
+          "note": "Cohort discounts may be negotiated. Donor-funded programmes may receive custom quotations.",
           "audiences": ["ngo"]
         }
       ]
@@ -272,7 +272,7 @@
       "items": [
         {
           "id": "executive-briefing",
-          "name": "Executive AI Briefing",
+          "name": "Free Executive AI Briefing",
           "qualifier": "free",
           "amount": 0,
           "unit": null,

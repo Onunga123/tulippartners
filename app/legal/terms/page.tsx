@@ -18,8 +18,9 @@ export default function TermsPage() {
   return (
     <LegalPage title="Terms of Use" path={PATH}>
       <p>
-        These terms explain the rules for using the Tulip Partners Limited
-        website. By using the site you agree to them.
+        These terms are a draft explanation of the rules for using the Tulip
+        Partners Limited website. They are not yet in force, and using the
+        site does not make this draft the final approved terms.
       </p>
 
       <h2>1. About the site</h2>
@@ -35,9 +36,12 @@ export default function TermsPage() {
       <p>
         You can use the site to book a free executive briefing or to ask about
         workshops and other sessions. A booking or an enquiry is not a
-        contract for paid work. Paid work is agreed in writing, and final
-        pricing is confirmed after a short scoping call. Prices shown on the
-        site are a guide until we confirm them.
+        contract for paid work. Paid work is agreed in writing. Where the
+        site shows a fixed price, that is the approved price for the stated
+        scope. Prices described as from, or starting from, are starting
+        prices and depend on scope. Custom engagements may require a written
+        quotation. Hosting, AI API consumption and third-party subscriptions
+        are charged separately where the relevant service says so.
       </p>
 
       <h2>3. AI readiness assessment</h2>

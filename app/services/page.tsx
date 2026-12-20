@@ -37,7 +37,7 @@ export default function ServicesPage() {
             />
             <ServiceCard
               title="Teams that use AI on real work"
-              description="Role-based training built on your own documents, tools and cases."
+              description="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
               href="/services/ai-training"
               serviceName="ai-training"
             />
@@ -49,7 +49,7 @@ export default function ServicesPage() {
             />
             <ServiceCard
               title="Responsible AI you can defend"
-              description="Internal policy, ODPC alignment and risk controls for your board."
+              description="Internal AI policy and a review against the Data Protection Act and published ODPC guidance. Not a compliance guarantee."
               href="/services/ai-governance"
               serviceName="ai-governance"
             />

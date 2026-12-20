@@ -18,18 +18,19 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPage title="Privacy Policy" path={PATH}>
       <p>
-        This policy explains how Tulip Partners Limited collects and uses
-        personal data when you use this website. It is written to follow the
-        Kenya Data Protection Act, 2019.
+        This draft policy explains how Tulip Partners Limited collects and
+        uses personal data when you use this website. It is intended to
+        reflect the Kenya Data Protection Act, 2019, and it is not yet the
+        final approved policy.
       </p>
 
       <h2>1. Who we are</h2>
       <p>
         Tulip Partners Limited is a company registered in Kenya (registration
-        number: [to be confirmed]) and based in Nairobi. We are the data
-        controller for the personal data described here. Our registration
+        number: [to be confirmed]) and based in Nairobi. Our registration
         status with the Office of the Data Protection Commissioner (ODPC) is
-        [to be confirmed].
+        [to be confirmed]. Whether Tulip Partners is the data controller for
+        each activity described here is [to be confirmed in legal review].
       </p>
 
       <h2>2. What personal data we collect</h2>

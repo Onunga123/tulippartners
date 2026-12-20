@@ -6,9 +6,7 @@
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
-import DeliverablesList from "@/components/DeliverablesList";
 import SectionHeading from "@/components/SectionHeading";
-import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion, { getFaqs } from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
@@ -22,7 +20,7 @@ import {
 
 const PATH = "/services/ai-training";
 const DESCRIPTION =
-  "AI training for organisations across Kenya: online and in-person masterclasses, plus corporate and NGO training. Pricing from KSh 25,000 per participant.";
+  "AI training for organisations across Kenya: online and in-person masterclasses, plus corporate and NGO training. The Online AI Masterclass is KSh 25,000 per participant.";
 
 export const metadata = buildMetadata({
   title: "AI Training for Organisations in Kenya | Tulip Partners",
@@ -58,37 +56,11 @@ const TRAINING_OPTIONS = [
   },
 ];
 
-// Derived only from the Appendix B training skeleton; owner to confirm under B7.
-const DELIVERABLES = [
-  "Skills and process audit before any lesson is written",
-  "Custom curriculum built on your real work",
-  "Training on your own documents, tools and cases",
-  "Working AI assistants for every workshop participant",
-  "Follow-up support after training",
-];
-
 const AUDIENCE = [
   "Finance teams",
   "HR & admin",
   "Communications and M&E",
   "Leadership",
-];
-
-// Delivery follow-up wording is owner input (B7); neutral placeholder wording until signed off.
-const STEPS = [
-  {
-    title: "Assess",
-    description:
-      "A skills and process audit before a lesson is written.",
-  },
-  {
-    title: "Design",
-    description: "A custom curriculum built on your real work.",
-  },
-  {
-    title: "Deliver",
-    description: "Training, plus follow-up support so skills stick.",
-  },
 ];
 
 export default function AITrainingPage() {
@@ -106,7 +78,7 @@ export default function AITrainingPage() {
       description: DESCRIPTION,
       path: PATH,
       serviceType: "AI training",
-      deliverables: DELIVERABLES,
+      deliverables: options.map(({ item }) => item.name),
     }),
     faqSchema(getFaqs("ai-training")),
     breadcrumb(BREADCRUMBS),
@@ -125,7 +97,7 @@ export default function AITrainingPage() {
 
       <Hero
         heading="AI training for organisations in Kenya"
-        subheading="We don't do generic AI seminars. We audit how your people actually work, then train them on your own documents, tools and cases — so skills survive Monday morning."
+        subheading="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
         trustLine=""
       />
 
@@ -194,8 +166,6 @@ export default function AITrainingPage() {
         </div>
       </section>
 
-      <DeliverablesList items={DELIVERABLES} />
-
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
           <SectionHeading heading="Who it's for" />
@@ -211,8 +181,6 @@ export default function AITrainingPage() {
           </ul>
         </div>
       </section>
-
-      <ProcessSteps heading="How it works" steps={STEPS} />
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">

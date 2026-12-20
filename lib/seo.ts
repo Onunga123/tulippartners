@@ -5,8 +5,33 @@
 import type { Metadata } from "next";
 
 const SITE_NAME = "Tulip Partners";
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.png`;
+const PRODUCTION_ORIGIN = "https://tulippartners.co.ke";
+
+/**
+ * Origin used for canonical URLs. Keeps the configured production domain when
+ * NEXT_PUBLIC_SITE_URL is already that domain, and never falls back to
+ * localhost or a Vercel preview host.
+ */
+export function canonicalOrigin(): string {
+  try {
+    const url = new URL(SITE_URL);
+    if (url.hostname === "tulippartners.co.ke" || url.hostname === "www.tulippartners.co.ke") {
+      return url.origin;
+    }
+  } catch {
+    // An unparseable site URL still needs a production canonical origin.
+  }
+  return PRODUCTION_ORIGIN;
+}
+
+/** Absolute canonical URL for a site path. The homepage is the bare origin. */
+export function canonicalUrl(path: string): string {
+  const origin = canonicalOrigin();
+  if (!path || path === "/") return origin;
+  return `${origin}${path.startsWith("/") ? path : `/${path}`}`;
+}
 
 interface BuildMetadataParams {
   title: string;
@@ -33,7 +58,7 @@ export function buildMetadata({
   noindex = false,
 }: BuildMetadataParams): Metadata {
   const fullTitle = exactTitle ? title : `${title} | ${SITE_NAME}`;
-  const url = `${SITE_URL}${path}`;
+  const url = canonicalUrl(path);
   const ogImage = image || DEFAULT_OG_IMAGE;
 
   return {
