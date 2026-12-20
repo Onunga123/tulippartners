@@ -118,7 +118,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-section-sm pt-6 border-t border-neutral-300 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-section-sm pt-6 max-md:pb-20 border-t border-neutral-300 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-small text-neutral-600">
             © {year} Tulip Partners Limited ·{" "}
             <Link href="/legal/privacy-policy" className="hover:text-brand-600">
