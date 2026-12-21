@@ -9,6 +9,7 @@ export interface TeamMember {
   card: string;
   bio: string;
   linkedin: string;
+  metaDescription?: string;
 }
 
 const linkClass =

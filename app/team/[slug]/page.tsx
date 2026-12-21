@@ -24,8 +24,8 @@ function metaTitle(member: TeamMember): string {
 }
 
 function metaDescription(member: TeamMember): string {
-  // First sentence of the card, kept within 155 characters.
-  const first = member.card.split(". ")[0].replace(/\.$/, "") + ".";
+  // Explicit description when set, otherwise the first sentence of the card. Kept within 155 characters.
+  const first = (member.metaDescription ?? member.card.split(". ")[0]).replace(/\.$/, "") + ".";
   return first.length <= 155 ? first : first.slice(0, 152).trimEnd() + "...";
 }
 
