@@ -75,7 +75,7 @@ export default function AboutPage() {
       />
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
-        heading="Bridging AI hype and practical operations"
+        heading="Bridging the gap between AI hype and practical operations"
         subheading="Tulip Partners is an AI consultancy in Kenya. We help organisations adopt AI, explaining it in plain language and putting compliance first and people at the centre."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
