@@ -116,7 +116,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
               Talk to us about your own AI priorities
             </h2>
             <p className="text-body text-neutral-600">
-              Book a free 90-minute executive briefing and we will look at where AI
+              Book a free executive briefing and we will look at where AI
               could help your organisation.
             </p>
             <div>

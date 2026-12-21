@@ -13,7 +13,7 @@ import { buildSchemaGraph, pageNode } from "@/lib/schema";
 export const metadata = buildMetadata({
   title: "AI Consulting Services in Kenya",
   description:
-    "Four services, one partner: AI strategy, training, implementation and governance for Kenyan organisations. Book a free 90-minute briefing.",
+    "Four services, one partner: AI strategy, training, implementation and governance for Kenyan organisations. Book a free briefing.",
   path: "/services",
 });
 

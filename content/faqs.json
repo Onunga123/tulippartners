@@ -32,9 +32,9 @@
     { "question": "Do small organisations really need this?", "answer": "Yes, particularly where staff use AI with personal, client or donor information. Policies can be proportionate to your organisation's size and risks." }
   ],
   "workshops": [
-    { "question": "How are session dates set?", "answer": "Book an available time through the calendar on the contact page, or contact us to agree a date. The booking is confirmed once the arrangements are agreed. The free briefing lasts 90 minutes, and the workshop lasts one day." },
+    { "question": "How are session dates set?", "answer": "Book an available time through the calendar on the contact page, or contact us to agree a date. The booking is confirmed once the arrangements are agreed. The workshop lasts one day." },
     { "question": "Where do sessions take place?", "answer": "We serve organisations across Kenya. When you book, we agree whether the session will be online or in person at an agreed location. In-person delivery depends on those arrangements. This does not mean that Tulip Partners has branches throughout Kenya or can guarantee an in-person session at every location." },
-    { "question": "How many people can attend?", "answer": "The AI Opportunity Workshop accommodates up to 15 participants for a fixed fee of KSh 75,000 per organisation. The Free Executive AI Briefing is a complimentary 90-minute session. Please contact us with any questions about group size." },
+    { "question": "How many people can attend?", "answer": "The AI Opportunity Workshop accommodates up to 15 participants for a fixed fee of KSh 75,000 per organisation. The Free Executive AI Briefing is a complimentary session. Please contact us with any questions about group size." },
     { "question": "How does payment work?", "answer": "The Free Executive AI Briefing has no fee. The AI Opportunity Workshop costs a fixed KSh 75,000 per organisation and covers up to 15 participants. We agree payment arrangements and confirm your booking when you book." }
   ],
   "ngos-development": [

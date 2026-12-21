@@ -16,7 +16,7 @@ import { buildSchemaGraph, localBusinessNode, pageNode } from "@/lib/schema";
 export const metadata = buildMetadata({
   title: "Book a Free AI Briefing",
   description:
-    "Book a free 90-minute executive briefing with Tulip Partners, or send an enquiry. WhatsApp, phone and email are also available.",
+    "Book a free executive briefing with Tulip Partners, or send an enquiry. WhatsApp, phone and email are also available.",
   path: "/contact",
 });
 

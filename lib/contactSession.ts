@@ -15,14 +15,14 @@ export interface ContactIntro {
 const NO_SESSION: ContactIntro = {
   heading: "Book a free Executive AI Briefing",
   description:
-    "Arrange a complimentary 90-minute conversation about your organisation's AI opportunities, priorities and next steps.",
+    "Arrange a complimentary conversation about your organisation's AI opportunities, priorities and next steps.",
 };
 
 const BY_CANONICAL_KEY: Record<string, ContactIntro> = {
   "executive-briefing": {
     heading: "Book a free Executive AI Briefing",
     description:
-      "Arrange a complimentary 90-minute executive conversation about practical AI opportunities for your organisation.",
+      "Arrange a complimentary executive conversation about practical AI opportunities for your organisation.",
   },
   "ai-opportunity-workshop": {
     heading: "Enquire about the AI Opportunity Workshop",
