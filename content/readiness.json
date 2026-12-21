@@ -1,15 +1,15 @@
 {
-  "_note": "DRAFT copy pending owner sign-off (B7-style). Six questions, each option worth 0-3 points; total 0-18 scales to 0-100. Each question feeds one service area. Tiers apply to the overall score; recommendations come from per-area percentages in lib/readiness.ts.",
+  "_note": "Copy approved by the owner on 21 December 2026. Six questions, each option worth 0-3 points; total 0-18 scales to 0-100. Each question feeds one service area. Tiers apply to the overall score; recommendations come from per-area percentages in lib/readiness.ts.",
   "questions": [
     {
       "id": "tools",
       "area": "ai-implementation",
       "legend": "Which best describes how your organisation uses AI tools today?",
       "options": [
-        { "label": "We don't use AI tools", "points": 0 },
-        { "label": "A few people use AI tools on their own", "points": 1 },
-        { "label": "Some teams use approved AI tools regularly", "points": 2 },
-        { "label": "AI tools are built into how several teams work", "points": 3 }
+        { "label": "We do not use AI tools.", "points": 0 },
+        { "label": "A few people use AI tools on their own.", "points": 1 },
+        { "label": "Some teams use approved AI tools regularly.", "points": 2 },
+        { "label": "AI tools are built into how several teams work.", "points": 3 }
       ]
     },
     {
@@ -17,10 +17,10 @@
       "area": "ai-governance",
       "legend": "Does your organisation have a written policy on using AI?",
       "options": [
-        { "label": "No policy, and we haven't discussed one", "points": 0 },
-        { "label": "We are discussing one, but nothing is written", "points": 1 },
-        { "label": "We have informal guidelines or a draft", "points": 2 },
-        { "label": "We have a written policy that staff have been told about", "points": 3 }
+        { "label": "We have no policy and have not discussed one.", "points": 0 },
+        { "label": "We are discussing one, but nothing is written.", "points": 1 },
+        { "label": "We have informal guidelines or a draft.", "points": 2 },
+        { "label": "We have a written policy, and staff have been told about it.", "points": 3 }
       ]
     },
     {
@@ -28,10 +28,10 @@
       "area": "ai-governance",
       "legend": "How do you handle personal or confidential data when staff use AI tools?",
       "options": [
-        { "label": "We haven't considered it", "points": 0 },
-        { "label": "Staff decide for themselves", "points": 1 },
-        { "label": "We have informal rules that most people follow", "points": 2 },
-        { "label": "We have clear written rules aligned to data protection requirements", "points": 3 }
+        { "label": "We have not thought about it.", "points": 0 },
+        { "label": "Staff decide for themselves.", "points": 1 },
+        { "label": "We have informal rules that most people follow.", "points": 2 },
+        { "label": "We have clear written rules that follow data protection requirements.", "points": 3 }
       ]
     },
     {
@@ -39,10 +39,10 @@
       "area": "ai-strategy",
       "legend": "How clear are you on where AI could improve your work?",
       "options": [
-        { "label": "We don't know where to start", "points": 0 },
-        { "label": "We have a few ideas but haven't prioritised them", "points": 1 },
-        { "label": "We have a prioritised list of use cases", "points": 2 },
-        { "label": "We have a roadmap with owners and expected returns", "points": 3 }
+        { "label": "We do not know where to start.", "points": 0 },
+        { "label": "We have a few ideas but have not prioritised them.", "points": 1 },
+        { "label": "We have a prioritised list of tasks AI could help with.", "points": 2 },
+        { "label": "We have a plan with owners and expected returns.", "points": 3 }
       ]
     },
     {
@@ -50,21 +50,21 @@
       "area": "ai-training",
       "legend": "How confident are your staff in using AI at work?",
       "options": [
-        { "label": "Most staff haven't tried it", "points": 0 },
-        { "label": "A few enthusiasts, while most people are unsure", "points": 1 },
-        { "label": "Many staff have had some training or practice", "points": 2 },
-        { "label": "Staff across roles are trained and confident", "points": 3 }
+        { "label": "Most staff have not tried it.", "points": 0 },
+        { "label": "A few staff are keen, but most are unsure.", "points": 1 },
+        { "label": "Many staff have had some training or practice.", "points": 2 },
+        { "label": "Staff in all roles are trained and confident.", "points": 3 }
       ]
     },
     {
       "id": "governance",
       "area": "ai-governance",
-      "legend": "Who is responsible for overseeing AI risk and use in your organisation?",
+      "legend": "Who is responsible for overseeing the risks and use of AI in your organisation?",
       "options": [
-        { "label": "No one", "points": 0 },
-        { "label": "Someone looks after it informally", "points": 1 },
-        { "label": "A named person or group, but it isn't formal yet", "points": 2 },
-        { "label": "A defined owner who reports to leadership regularly", "points": 3 }
+        { "label": "No one.", "points": 0 },
+        { "label": "Someone looks after it informally.", "points": 1 },
+        { "label": "A named person or group, but it is not formal yet.", "points": 2 },
+        { "label": "A defined owner who reports to leadership regularly.", "points": 3 }
       ]
     }
   ],
@@ -73,25 +73,25 @@
       "name": "AI strategy",
       "href": "/services/ai-strategy",
       "headline": "Find where AI will pay off first",
-      "reason": "Your answers suggest AI opportunities aren't yet prioritised. A strategy engagement turns scattered ideas into a ranked roadmap."
+      "reason": "Your answers suggest AI opportunities are not yet prioritised. An AI strategy engagement turns scattered ideas into a ranked roadmap."
     },
     "ai-training": {
       "name": "AI training",
       "href": "/services/ai-training",
       "headline": "Build confidence across your teams",
-      "reason": "Staff skills look like a gap. Role-based training helps teams use AI safely on real work."
+      "reason": "Staff skills look like a gap. Training for each role helps teams use AI safely on real work."
     },
     "ai-implementation": {
       "name": "AI implementation",
       "href": "/services/ai-implementation",
       "headline": "Put AI into your day-to-day workflows",
-      "reason": "Tool use is still limited. Implementation work builds practical automations and assistants that run in production."
+      "reason": "Tool use is still limited. Implementation work builds practical automations and assistants that run in daily use."
     },
     "ai-governance": {
       "name": "AI governance",
       "href": "/services/ai-governance",
-      "headline": "Start with a governance policy",
-      "reason": "Policy, data handling and oversight are the areas to strengthen first. A governance engagement sets clear rules and ownership."
+      "headline": "Start with an AI policy",
+      "reason": "Policy, data handling and oversight are the areas to strengthen first. AI governance work sets clear rules and ownership."
     }
   },
   "tiers": [
@@ -114,5 +114,5 @@
       "summary": "Your foundations are strong. The focus now is scaling what works and keeping it well governed."
     }
   ],
-  "strongNote": "You're well placed across every area we looked at. If you'd like a second opinion on your next step, book a free briefing."
+  "strongNote": "You are well placed in every area we looked at. If you would like a second opinion on your next step, book a free briefing."
 }
