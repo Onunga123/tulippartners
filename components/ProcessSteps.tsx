@@ -16,15 +16,15 @@ interface ProcessStepsProps {
 const DEFAULT_STEPS: ProcessStep[] = [
   {
     title: "Diagnose",
-    description: "We examine how your people and workflows actually operate.",
+    description: "We look at how your people and processes really work.",
   },
   {
     title: "Decide",
-    description: "We prioritise the areas where AI genuinely pays off, with the expected ROI.",
+    description: "We choose where AI will pay off most, and estimate the return.",
   },
   {
     title: "Deploy",
-    description: "We train your teams and build systems that run in daily use.",
+    description: "We train your teams and build tools they use every day.",
   },
   {
     title: "Defend",
