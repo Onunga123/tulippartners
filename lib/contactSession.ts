@@ -13,24 +13,24 @@ export interface ContactIntro {
 }
 
 const NO_SESSION: ContactIntro = {
-  heading: "Book a Free Executive AI Briefing",
+  heading: "Book a free Executive AI Briefing",
   description:
     "Arrange a complimentary 90-minute conversation about your organisation's AI opportunities, priorities and next steps.",
 };
 
 const BY_CANONICAL_KEY: Record<string, ContactIntro> = {
   "executive-briefing": {
-    heading: "Book a Free Executive AI Briefing",
+    heading: "Book a free Executive AI Briefing",
     description:
       "Arrange a complimentary 90-minute executive conversation about practical AI opportunities for your organisation.",
   },
   "ai-opportunity-workshop": {
-    heading: "Enquire About the AI Opportunity Workshop",
+    heading: "Enquire about the AI Opportunity Workshop",
     description:
       "Discuss a one-day AI Opportunity Workshop for up to 15 participants, at a fixed fee of KSh 75,000 per organisation.",
   },
   "implementation-sprint": {
-    heading: "Enquire About the Two-Week AI Implementation Sprint",
+    heading: "Enquire about the Two-Week AI Implementation Sprint",
     description:
       "Discuss a two-week engagement to configure or develop, test and hand over one working AI solution for an agreed organisational problem. Fees start at KSh 135,000 per organisation.",
   },

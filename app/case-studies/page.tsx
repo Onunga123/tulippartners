@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   title: "AI Consulting Case Studies in Kenya | Tulip Partners",
   exactTitle: true,
   description:
-    "Real outcomes: how Kenyan organisations cut reporting time, trained teams and deployed AI safely. See the results.",
+    "Case studies are coming soon.",
   path: PATH,
 });
 
@@ -47,7 +47,7 @@ export default function CaseStudiesPage() {
       />
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
-        heading="AI consulting results, measured"
+        heading="Case studies"
         subheading="Every case study shows what changed."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"

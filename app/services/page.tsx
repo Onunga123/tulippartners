@@ -34,7 +34,7 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Hero
-        heading="AI consulting services, end to end"
+        heading="AI consulting services from start to finish"
         subheading="Four services from one partner: AI strategy, training, implementation and governance for Kenyan organisations. Choose the one you need now, or start with a free briefing and we will help you decide."
         trustLine=""
       />

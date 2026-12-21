@@ -47,7 +47,7 @@ export default function InsightsPage() {
       />
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
-        heading={"Insights & guides"}
+        heading="Insights and guides"
         subheading="Practical guides on AI strategy, adoption and governance for Kenyan organisations."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
