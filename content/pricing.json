@@ -8,7 +8,7 @@
       "curriculumTitle": "Masterclass curriculum",
       "curriculum": [
         "AI foundations",
-        "Prompt engineering and advanced LLM usage",
+        "Prompt engineering and advanced use of large language models (LLMs)",
         "AI-powered research",
         "Image generation and AI-driven design",
         "AI-powered video creation",
@@ -46,7 +46,7 @@
           "qualifier": "fixed",
           "amount": 25000,
           "unit": "per employee",
-          "condition": "Minimum 10 participants",
+          "condition": "At least 10 participants",
           "scope": null,
           "positioning": null,
           "note": null,
@@ -61,7 +61,7 @@
           "condition": null,
           "scope": null,
           "positioning": null,
-          "note": "Cohort discounts may be negotiated. Donor-funded programmes may receive custom quotations.",
+          "note": "Discounts may be negotiated for groups, and donor-funded programmes may receive tailored quotations.",
           "audiences": ["ngo"]
         }
       ]
@@ -79,10 +79,10 @@
           "condition": null,
           "scope": [
             "Stakeholder interviews",
-            "Organisational AI readiness assessment",
+            "Assessment of your organisation's AI readiness",
             "Business process analysis",
             "Identification and prioritisation of AI opportunities",
-            "AI risks and governance considerations",
+            "AI risk and governance considerations",
             "Written assessment report",
             "Practical 90-day implementation roadmap",
             "Management presentation"
@@ -108,13 +108,13 @@
             "Detailed AI strategy",
             "Business cases and prioritised investments",
             "Implementation priorities",
-            "Governance framework and organisational AI usage policy",
+            "Governance framework and AI usage policy for your organisation",
             "Technology recommendations",
             "12-month implementation roadmap",
             "Executive presentation"
           ],
           "positioning": null,
-          "note": "Builds on the AI Readiness and Strategy Assessment. Larger engagements receive customised quotations.",
+          "note": "Builds on the AI Readiness and Strategy Assessment. Larger engagements receive tailored quotations.",
           "audiences": ["ngo", "sme"]
         }
       ]
@@ -218,7 +218,7 @@
           "condition": null,
           "scope": null,
           "positioning": [
-            "Scheduled advisory",
+            "Scheduled advice",
             "AI tool and subscription guidance",
             "Adoption review",
             "Recommendations",
@@ -240,7 +240,7 @@
             "Adoption and performance reviews",
             "Governance guidance",
             "Staff refresher sessions",
-            "Quarterly management reporting"
+            "Quarterly management reports"
           ],
           "note": null,
           "audiences": ["ngo", "sme"]
@@ -254,12 +254,12 @@
           "condition": null,
           "scope": null,
           "positioning": [
-            "Ongoing advisory",
-            "Deployed workflow optimisation",
+            "Ongoing advice",
+            "Optimisation of deployed workflows",
             "Technical coordination",
             "Governance reviews",
             "Staff support",
-            "Monthly performance reporting"
+            "Monthly performance reports"
           ],
           "note": null,
           "audiences": ["ngo", "sme"]

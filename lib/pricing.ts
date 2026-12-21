@@ -47,7 +47,7 @@ function formatAmount(amount: number): string {
 /** The one approved way to show a price, for example "Starting from KSh 75,000 per organisation". */
 export function formatPrice(item: PriceItem): string {
   if (item.qualifier === "free") return "Free";
-  if (item.qualifier === "custom") return "Custom quotation";
+  if (item.qualifier === "custom") return "Tailored quotation";
 
   if (item.amount === null) {
     throw new Error(

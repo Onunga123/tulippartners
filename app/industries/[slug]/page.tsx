@@ -94,7 +94,7 @@ export default async function IndustryPage({ params }: PageProps) {
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <SectionHeading
             heading="Pricing"
-            subheading="Prices are in Kenyan shillings (KSh). The notes under each service say where a customised or scoped quotation applies and where other costs are charged separately."
+            subheading="All prices are in Kenyan shillings (KSh). The notes under each service show where a tailored or scoped quotation applies and where other costs are charged separately."
           />
           <PriceTable audience={industry.audience} />
           <div className="flex flex-col gap-3">
