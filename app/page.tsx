@@ -73,25 +73,25 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <ServiceCard
               title="Know where AI pays off"
-              description="A prioritised roadmap with ROI, so you invest in the right things first."
+              description="Get a prioritised roadmap with return on investment (ROI), so that you invest in the right things first."
               href="/services/ai-strategy"
               serviceName="ai-strategy"
             />
             <ServiceCard
               title="Teams that use AI on real work"
-              description="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
+              description="Online and in-person AI masterclasses, as well as corporate and NGO training, for organisations across Kenya."
               href="/services/ai-training"
               serviceName="ai-training"
             />
             <ServiceCard
               title="AI built into your workflows"
-              description="Automations, internal assistants and integrations that run in production."
+              description="Automations, internal assistants and integrations that run in daily use."
               href="/services/ai-implementation"
               serviceName="ai-implementation"
             />
             <ServiceCard
               title="Responsible AI you can defend"
-              description="Internal AI policy and a review against the Data Protection Act and published ODPC guidance. Not a compliance guarantee."
+              description="An internal AI policy, and a review against the Data Protection Act and published Office of the Data Protection Commissioner (ODPC) guidance. This is not a guarantee of compliance."
               href="/services/ai-governance"
               serviceName="ai-governance"
             />
@@ -103,22 +103,21 @@ export default function HomePage() {
 
       <StatBlock
         variant="metrics"
-        heading="What you walk away with"
+        heading="What you leave with"
         stats={[
-          { value: "Board-ready AI strategy", label: "Strategy" },
+          { value: "An AI strategy ready for your board", label: "Strategy" },
           { value: "Training on the published curriculum", label: "Training" },
-          { value: "AI policy and risk controls", label: "Governance" },
+          { value: "An AI policy and risk controls", label: "Governance" },
         ]}
       />
 
       <section className="w-full bg-brand-50">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col items-center gap-4 text-center">
           <h2 className="text-h2 font-semibold text-neutral-900">
-            How AI-ready is your organisation?
+            How ready is your organisation for AI?
           </h2>
           <p className="max-w-prose text-small text-neutral-600">
-            Score yourself in 3 minutes across tools, policy, data privacy and
-            workflows. No email required to see your result.
+            Score yourself in three minutes on tools, policy, data privacy and workflows. You do not need to give an email address to see your result.
           </p>
           <PrimaryCTA
             label="Take the 3-Minute Readiness Check"

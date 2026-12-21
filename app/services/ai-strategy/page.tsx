@@ -36,37 +36,37 @@ const BREADCRUMBS = [
 ];
 
 const DELIVERABLES = [
-  "AI opportunity audit across your workflows",
-  "Tool and application shortlist (with cost and effort per option)",
-  "Prioritised roadmap: quick wins versus 12-month bets",
-  "ROI model per initiative",
-  "Board-ready strategy document",
+  "An audit of AI opportunities across your workflows",
+  "A shortlist of tools and applications, with the cost and effort of each option",
+  "A prioritised roadmap separating quick wins from 12-month bets",
+  "A return on investment (ROI) model for each initiative",
+  "A strategy document ready for your board",
 ];
 
 const AUDIENCE = [
-  "CEOs & boards",
+  "CEOs and boards",
   "Finance leads",
-  "Programme and delivery heads",
-  "Ops managers",
+  "Heads of programmes and delivery",
+  "Operations managers",
 ];
 
 // Deploy and Defend wording is owner input (B7); neutral placeholder wording until signed off.
 const STEPS = [
   {
     title: "Diagnose",
-    description: "A workflow audit, usually 1 to 2 weeks.",
+    description: "A workflow audit, usually lasting one to two weeks.",
   },
   {
     title: "Decide",
-    description: "A prioritised roadmap with ROI for each initiative.",
+    description: "A prioritised roadmap with the ROI of each initiative.",
   },
   {
     title: "Deploy",
-    description: "Hand-off to implementation when you are ready to build.",
+    description: "A handover to implementation when you are ready to build.",
   },
   {
     title: "Defend",
-    description: "Pair the strategy with governance so it holds up.",
+    description: "Pair the strategy with an AI policy and risk controls.",
   },
 ];
 
@@ -96,7 +96,7 @@ export default function AIStrategyPage() {
 
       <Hero
         heading="AI strategy consulting in Kenya"
-        subheading="Most organisations don't need more AI tools. They need a decision. We help you choose where AI genuinely pays off, in plain language, with a board-ready output."
+        subheading="Most organisations do not need more AI tools. They need a decision. We help you choose where AI genuinely pays off, explain it in plain language and give you a document ready for your board."
         trustLine=""
       />
 
@@ -104,7 +104,7 @@ export default function AIStrategyPage() {
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
-          <SectionHeading heading="Who it's for" />
+          <SectionHeading heading="Who it is for" />
           <ul className="flex flex-wrap gap-3">
             {AUDIENCE.map((person) => (
               <li
@@ -123,7 +123,7 @@ export default function AIStrategyPage() {
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">
           <p className="max-w-prose text-body text-neutral-900">
-            Strategy without governance is risk. Most clients pair these.{" "}
+            Strategy without governance carries risk. Most clients combine the two.{" "}
             <Link
               href="/services/ai-governance"
               className="font-semibold text-brand-600 hover:text-brand-700"

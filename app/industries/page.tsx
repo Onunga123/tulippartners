@@ -43,17 +43,17 @@ const SERVICE_OVERVIEW = [
   {
     name: "AI Training",
     description:
-      "Practical training for your people, through online and in-person masterclasses and team training.",
+      "Practical training for your people through online and in-person masterclasses and team training.",
   },
   {
     name: "AI Readiness and Strategy Assessment",
     description:
-      "A review of how ready your organisation is for AI, with prioritised opportunities and a practical 90-day implementation roadmap. It is a separate service from the full strategy and governance development.",
+      "A review of your organisation's readiness for AI, with prioritised opportunities and a practical 90-day implementation roadmap. It is separate from the full strategy and governance development.",
   },
   {
     name: "AI Strategy and Governance Development",
     description:
-      "Builds on the assessment with a detailed AI strategy, a governance framework and organisational AI usage policy, and a 12-month implementation roadmap.",
+      "Builds on the assessment with a detailed AI strategy, a governance framework, an AI usage policy for your organisation and a 12-month implementation roadmap.",
   },
   {
     name: "AI Implementation and Automation",
@@ -63,7 +63,7 @@ const SERVICE_OVERVIEW = [
   {
     name: "AI Advisory and Continuous Support",
     description:
-      "Ongoing monthly support to help your team adopt and manage AI once it is in place.",
+      "Monthly support to help your team adopt and manage AI once it is in place.",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function IndustriesPage() {
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <SectionHeading
             heading="Choose your sector"
-            subheading="Each page covers the services, pricing and questions most relevant to your organisation."
+            subheading="Each page sets out the services, prices and questions most relevant to you."
           />
           <ul className="grid gap-6 md:grid-cols-2">
             {industries.map((industry) => (
@@ -110,7 +110,7 @@ export default function IndustriesPage() {
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <SectionHeading
             heading="How our services fit together"
-            subheading="Each service has its own scope, so you can start where it makes sense for your organisation."
+            subheading="Each service has its own scope, so you can start wherever makes sense for your organisation."
           />
           <ul className="grid gap-6 md:grid-cols-2">
             {SERVICE_OVERVIEW.map((service) => (

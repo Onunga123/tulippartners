@@ -34,7 +34,7 @@ const schema = buildSchemaGraph([
 
 const EMPTY_HEADING = "Insights coming soon";
 const EMPTY_BODY =
-  "Our first practical guides on AI strategy, training and governance are being written now. Check back soon, or try the 3-minute AI readiness assessment.";
+  "We are now writing our first practical guides on AI strategy, training and governance. Check back soon, or try the 3-minute AI readiness assessment.";
 
 export default function InsightsPage() {
   const posts = getInsights();

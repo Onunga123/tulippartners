@@ -47,7 +47,7 @@ const SERVICES = [
   {
     name: "AI Strategy & Roadmapping",
     href: "/services/ai-strategy",
-    text: "Find where AI will pay off first, and plan the route.",
+    text: "Find where AI will pay off first and plan the route.",
   },
   {
     name: "Corporate AI Training",
@@ -57,7 +57,7 @@ const SERVICES = [
   {
     name: "AI Implementation",
     href: "/services/ai-implementation",
-    text: "Put AI into your day-to-day workflows.",
+    text: "Put AI into your daily workflows.",
   },
   {
     name: "AI Governance & Compliance",
@@ -76,7 +76,7 @@ export default function AboutPage() {
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
         heading="Bridging AI hype and practical operations"
-        subheading="Tulip Partners is an AI consultancy in Kenya. We help organisations adopt AI in plain language, with compliance first and people at the centre."
+        subheading="Tulip Partners is an AI consultancy in Kenya. We help organisations adopt AI, explaining it in plain language and putting compliance first and people at the centre."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
       />

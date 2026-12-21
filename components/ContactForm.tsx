@@ -18,7 +18,7 @@ const SUCCESS_MESSAGE =
 const OFFLINE_LABEL = "You are offline. Reconnect to submit";
 
 const SECTOR_OPTIONS = [
-  { value: "ngos-development", label: "NGOs & Development" },
+  { value: "ngos-development", label: "NGOs and development" },
   { value: "smes", label: "SMEs" },
   { value: "other", label: "Other" },
 ];

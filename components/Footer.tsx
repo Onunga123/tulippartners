@@ -28,8 +28,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-small text-brand-100">
-              We turn AI ambition into working systems: strategy, skills,
-              implementation and governance for Kenyan organisations.
+              We turn AI ambition into working systems through strategy, skills, implementation and governance for Kenyan organisations.
             </p>
             <address className="not-italic text-small text-brand-100 flex flex-col gap-1">
               <span>Brookside Drive, Westlands, Nairobi, Kenya</span>
@@ -128,7 +127,7 @@ export default function Footer() {
             <Link href="/legal/terms" className="inline-block py-2 max-md:py-3.5 hover:text-white">Terms</Link>
           </p>
           <p className="text-small text-brand-100">
-            Tulip Partners Limited, registered in Kenya · Open 24/7
+            Registered in Kenya · Open 24/7
           </p>
         </div>
       </div>

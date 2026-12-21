@@ -43,7 +43,7 @@ export default function AIReadinessAssessmentPage() {
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
         heading="How AI-ready is your organisation?"
-        subheading="3 minutes, no email required to see your score"
+        subheading="It takes three minutes, and you do not need to give an email address to see your score."
         primaryLabel="Start the assessment"
         primaryHref="#assessment"
       />

@@ -40,7 +40,7 @@ const BREADCRUMBS = [
 const TRAINING_OPTIONS = [
   {
     id: "online-masterclass",
-    delivery: "Available to participants and organisations across Kenya.",
+    delivery: "Open to participants and organisations across Kenya.",
   },
   {
     id: "in-person-masterclass",
@@ -58,8 +58,7 @@ const TRAINING_OPTIONS = [
 
 const AUDIENCE = [
   "Finance teams",
-  "HR & admin",
-  "Communications and M&E",
+  "HR and administration", "Communications", "Monitoring and evaluation (M&E)",
   "Leadership",
 ];
 
@@ -97,15 +96,15 @@ export default function AITrainingPage() {
 
       <Hero
         heading="AI training for organisations in Kenya"
-        subheading="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
+        subheading="Online and in-person AI masterclasses, as well as corporate and NGO training, for organisations across Kenya."
         trustLine=""
       />
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-8">
           <SectionHeading
-            heading="Training options and pricing"
-            subheading="Prices are in Kenyan shillings (KSh)."
+            heading="Training options and prices"
+            subheading="All prices are in Kenyan shillings (KSh)."
           />
           <ul className="grid gap-6 md:grid-cols-2">
             {options.map(({ item, delivery }) => (
@@ -147,7 +146,7 @@ export default function AITrainingPage() {
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">
           <p className="max-w-prose text-body text-neutral-900">
-            Looking for pricing and services for your sector? See{" "}
+            For prices and services in your sector, see{" "}
             <Link
               href="/industries/ngos-development"
               className="font-semibold text-brand-600 hover:text-brand-700"
@@ -168,7 +167,7 @@ export default function AITrainingPage() {
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
-          <SectionHeading heading="Who it's for" />
+          <SectionHeading heading="Who it is for" />
           <ul className="flex flex-wrap gap-3">
             {AUDIENCE.map((person) => (
               <li
@@ -185,7 +184,7 @@ export default function AITrainingPage() {
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">
           <p className="max-w-prose text-body text-neutral-900">
-            Prefer a fixed, bookable session?{" "}
+            Would you prefer a fixed session that you can book?{" "}
             <Link
               href="/workshops"
               className="font-semibold text-brand-600 hover:text-brand-700"

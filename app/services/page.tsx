@@ -35,7 +35,7 @@ export default function ServicesPage() {
       />
       <Hero
         heading="AI consulting services, end to end"
-        subheading="Four services, one partner: AI strategy, training, implementation and governance for Kenyan organisations. Pick the one you need now, or start with a free briefing and we will help you choose."
+        subheading="Four services from one partner: AI strategy, training, implementation and governance for Kenyan organisations. Choose the one you need now, or start with a free briefing and we will help you decide."
         trustLine=""
       />
 
@@ -45,25 +45,25 @@ export default function ServicesPage() {
           <div className="grid gap-6 md:grid-cols-2">
             <ServiceCard
               title="Know where AI pays off"
-              description="A prioritised roadmap with ROI, so you invest in the right things first."
+              description="Get a prioritised roadmap with return on investment (ROI), so that you invest in the right things first."
               href="/services/ai-strategy"
               serviceName="ai-strategy"
             />
             <ServiceCard
               title="Teams that use AI on real work"
-              description="Online and in-person AI masterclasses, plus corporate and NGO training, for organisations across Kenya."
+              description="Online and in-person AI masterclasses, as well as corporate and NGO training, for organisations across Kenya."
               href="/services/ai-training"
               serviceName="ai-training"
             />
             <ServiceCard
               title="AI built into your workflows"
-              description="Automations, internal assistants and integrations that run in production."
+              description="Automations, internal assistants and integrations that run in daily use."
               href="/services/ai-implementation"
               serviceName="ai-implementation"
             />
             <ServiceCard
               title="Responsible AI you can defend"
-              description="Internal AI policy and a review against the Data Protection Act and published ODPC guidance. Not a compliance guarantee."
+              description="An internal AI policy, and a review against the Data Protection Act and published Office of the Data Protection Commissioner (ODPC) guidance. This is not a guarantee of compliance."
               href="/services/ai-governance"
               serviceName="ai-governance"
             />

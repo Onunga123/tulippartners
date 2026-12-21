@@ -38,30 +38,30 @@ const BREADCRUMBS = [
 
 // Integration examples are owner input (B7); generic examples until signed off.
 const DELIVERABLES = [
-  "Workflow automation (reports, communications, data entry)",
+  "Automation of workflows such as reports, communications and data entry",
   "Internal AI assistants trained on your documents",
-  "Integrations with your existing systems, such as spreadsheets, ERP and CRM",
-  "Handover documentation and a staff walkthrough",
-  "A measurable baseline versus after-state",
+  "Integration with your existing systems, such as spreadsheets, business management (ERP) or customer records (CRM) systems",
+  "Handover documentation and a walkthrough for your staff",
+  "A measurable comparison of performance before and after",
 ];
 
 // Support wording is owner input (B7); neutral placeholder wording until signed off.
 const STEPS = [
   {
     title: "Diagnose",
-    description: "Process mapping and a feasibility check.",
+    description: "We map the process and check feasibility.",
   },
   {
     title: "Pilot",
-    description: "One workflow, fixed scope, measured results.",
+    description: "We test one workflow with a fixed scope and measure the results.",
   },
   {
     title: "Deploy",
-    description: "Rollout and integration into your systems.",
+    description: "We roll out the solution and integrate it into your systems.",
   },
   {
     title: "Support",
-    description: "Handover and support after go-live.",
+    description: "We hand over and provide support after launch.",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function AIImplementationPage() {
 
       <Hero
         heading="AI implementation & automation in Kenya"
-        subheading="Training changes what people know. Implementation changes what your business does. We build and integrate AI into the systems you already run."
+        subheading="Training changes what people know. Implementation changes what your business does. We build AI and integrate it into the systems you already use."
         trustLine=""
       />
 
@@ -106,7 +106,7 @@ export default function AIImplementationPage() {
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
           <SectionHeading
             heading={sprint.name}
-            subheading="A time-bound engagement that delivers a working solution for an agreed use case."
+            subheading="A time-limited engagement that delivers a working solution for an agreed use case."
           />
           <article className="flex min-w-0 max-w-prose flex-col gap-3 rounded-lg border border-neutral-300 bg-white p-6 shadow-card">
             <p className="text-h3 text-brand-700">{formatPrice(sprint)}</p>

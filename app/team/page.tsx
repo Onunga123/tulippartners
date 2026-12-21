@@ -56,7 +56,7 @@ export default function TeamPage() {
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
         heading="The Tulip Partners team"
-        subheading="The researchers and engineers behind Tulip Partners, turning AI strategy into working systems."
+        subheading="Meet the researchers and engineers behind Tulip Partners, who turn AI strategy into working systems."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
       />

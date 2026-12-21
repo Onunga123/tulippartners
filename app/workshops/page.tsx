@@ -73,7 +73,7 @@ export default function WorkshopsPage() {
       </div>
       <Hero
         heading="AI workshops for organisations in Kenya"
-        subheading="Explore practical AI sessions for your organisation, from a free executive briefing to a focused, one-day AI Opportunity Workshop."
+        subheading="Explore practical AI sessions for your organisation, from a free executive briefing to a focused one-day AI Opportunity Workshop."
         trustLine=""
         primaryLabel="Request a Custom Session"
         primaryHref="/contact?session=custom"

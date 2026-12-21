@@ -34,7 +34,7 @@ const schema = buildSchemaGraph([
 
 const EMPTY_HEADING = "Case studies coming soon";
 const EMPTY_BODY =
-  "We're finalising our first client outcomes, each with measured results. In the meantime, explore our services or book a free briefing.";
+  "In the meantime, explore our services or book a free briefing.";
 
 export default function CaseStudiesPage() {
   const caseStudies = getCaseStudies();
@@ -48,7 +48,7 @@ export default function CaseStudiesPage() {
       <Breadcrumbs items={BREADCRUMBS} withSchema={false} />
       <Hero
         heading="AI consulting results, measured"
-        subheading="Every case study shows what changed, with a number to prove it."
+        subheading="Every case study shows what changed."
         primaryLabel="Book a free briefing"
         primaryHref="/contact"
       />

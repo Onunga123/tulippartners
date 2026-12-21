@@ -199,7 +199,7 @@
             "Handover"
           ],
           "positioning": null,
-          "note": "Hosting, AI API consumption and third-party subscriptions are charged separately. Exact deliverables depend on the agreed use case.",
+          "note": "Hosting, AI API usage and third-party subscriptions are charged separately. Exact deliverables depend on the agreed use case.",
           "audiences": ["ngo", "sme"]
         }
       ]

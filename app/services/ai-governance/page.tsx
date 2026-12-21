@@ -37,24 +37,43 @@ const BREADCRUMBS = [
 ];
 
 const DELIVERABLES = [
-  "Internal AI use policy (staff-facing, in plain language)",
-  "Review of AI-related personal-data practices against the Kenya Data Protection Act and published ODPC guidance (not ODPC registration, and not a compliance guarantee)",
-  "AI risk register, use case by use case",
-  "Board and executive briefing pack",
-  "Rollout: staff communication and acknowledgment workflow",
+  "An internal AI use policy for staff, written in plain language",
+  "A review of AI-related personal-data practices against the Kenya Data Protection Act and published ODPC guidance (this is not ODPC registration or a guarantee of compliance)",
+  "An AI risk register, covering each use case",
+  "A briefing pack for your board and executives",
+  "Rollout support: communicating with staff and a process for recording their acknowledgement",
 ];
 
 const WHY_NOW = [
-  "Unmonitored staff AI use is a data-protection exposure.",
+  "Unmonitored use of AI by staff exposes you to data-protection risk.",
   "Clients and donors increasingly ask for AI policies.",
-  "Governance is cheaper than incident response.",
+  "Governance costs less than responding to an incident.",
 ];
 
 const AUDIENCE = [
-  "Boards & executives",
+  "Boards and executives",
   "Compliance and data-protection leads",
-  "NGO leadership (donor compliance)",
+  "NGO leaders (donor compliance)",
   "HR",
+];
+
+const STEPS = [
+  {
+    title: "Review",
+    description: "We review how staff use AI and handle personal data.",
+  },
+  {
+    title: "Write",
+    description: "We write the policy and the risk register.",
+  },
+  {
+    title: "Brief",
+    description: "We brief the board.",
+  },
+  {
+    title: "Roll out",
+    description: "We roll out the policy, with staff acknowledgement.",
+  },
 ];
 
 export default function AIGovernancePage() {
@@ -83,7 +102,7 @@ export default function AIGovernancePage() {
 
       <Hero
         heading="AI governance & compliance consulting in Kenya"
-        subheading="Your staff may already be using AI. We can help you write an internal AI policy and review personal-data practices against the Data Protection Act and published ODPC guidance. That review does not register you with the ODPC and does not make your use of AI compliant."
+        subheading="Your staff may already be using AI. We can help you write an internal AI policy and review your personal-data practices against the Data Protection Act and published Office of the Data Protection Commissioner (ODPC) guidance. This review does not register you with the ODPC, nor does it make your use of AI compliant."
         trustLine=""
       />
 
@@ -102,7 +121,7 @@ export default function AIGovernancePage() {
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter py-section-sm flex flex-col gap-6">
-          <SectionHeading heading="Who it's for" />
+          <SectionHeading heading="Who it is for" />
           <ul className="flex flex-wrap gap-3">
             {AUDIENCE.map((person) => (
               <li
@@ -116,7 +135,7 @@ export default function AIGovernancePage() {
         </div>
       </section>
 
-      <ProcessSteps heading="How it works" />
+      <ProcessSteps heading="How it works" steps={STEPS} />
 
       <section className="w-full">
         <div className="max-w-content mx-auto px-gutter pb-section-sm">
