@@ -127,7 +127,7 @@ export default function Footer() {
             <Link href="/legal/terms" className="inline-block py-2 max-md:py-3.5 hover:text-white">Terms</Link>
           </p>
           <p className="text-small text-brand-100">
-            Registered in Kenya · Open 24/7
+            Open 24/7
           </p>
         </div>
       </div>
