@@ -18,7 +18,7 @@ interface CTASectionProps {
 }
 
 export default function CTASection({
-  heading = "Book a free 90-minute executive briefing",
+  heading = "Book a free executive briefing",
   subheading = "No sales pitch and no jargon. You will leave with a clear view of where AI genuinely pays off for your organisation.",
   primaryLabel = "Book a Free Briefing",
   primaryHref = "/contact",
