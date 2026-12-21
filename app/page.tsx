@@ -106,7 +106,7 @@ export default function HomePage() {
         heading="What you leave with"
         stats={[
           { value: "An AI strategy ready for your board", label: "Strategy" },
-          { value: "Training on the published curriculum", label: "Training" },
+          { value: "Training on our own curriculum", label: "Training" },
           { value: "An AI policy and risk controls", label: "Governance" },
         ]}
       />
