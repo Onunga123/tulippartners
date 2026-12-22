@@ -2,6 +2,8 @@
 // Single tracking wrapper per Addendum §2 and PRD §7.
 // All components must call track() instead of calling gtag/dataLayer directly.
 
+import { hasAnalyticsConsent } from "@/lib/consent";
+
 type EventParams = Record<string, string | number | boolean | undefined>;
 
 declare global {
@@ -16,6 +18,8 @@ declare global {
  */
 export function track(eventName: string, params?: EventParams): void {
   if (typeof window === "undefined") return;
+  // No analytics events are recorded until the visitor accepts analytics cookies.
+  if (!hasAnalyticsConsent()) return;
   if (!window.dataLayer) {
     window.dataLayer = [];
   }

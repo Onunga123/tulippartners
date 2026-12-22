@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
 const CONTACT_EMAIL =
@@ -125,6 +126,7 @@ export default function Footer() {
             </Link>
             {" · "}
             <Link href="/legal/terms" className="inline-block py-2 max-md:py-3.5 hover:text-white">Terms</Link>
+            <CookieSettingsButton className="inline-block py-2 max-md:py-3.5 hover:text-white" />
           </p>
           <p className="text-small text-brand-100">
             Open 24/7

@@ -24,7 +24,7 @@ function EmailLink() {
 export default function PrivacyPolicyPage() {
   return (
     <LegalPage title="Privacy Policy" path={PATH} draft={false}>
-      <p>Last updated: 21 December 2026</p>
+      <p>Last updated: 22 December 2026</p>
 
       <h2>Who we are</h2>
       <p>
@@ -48,9 +48,9 @@ export default function PrivacyPolicyPage() {
           days. We do not ask for your email to show your score.
         </li>
         <li>
-          Analytics: the pages visited and buttons clicked, collected through
-          Google Tag Manager and Google Analytics so we can see how the site is
-          used.
+          Analytics, only if you accept analytics cookies: the pages visited
+          and buttons clicked, collected through Google Tag Manager and Google
+          Analytics so we can see how the site is used.
         </li>
       </ul>
       <p>
@@ -63,7 +63,8 @@ export default function PrivacyPolicyPage() {
       <h2>Who receives it</h2>
       <p>
         We do not sell your data. Resend sends our email, Cal.com runs
-        bookings, Vercel hosts the site and Google provides analytics. They
+        bookings, Vercel hosts the site and Google provides analytics if you accept
+        analytics cookies. They
         process it for us, outside Kenya, under their own data protection
         terms. We share only what each needs. By submitting a form or
         booking, you agree to this. WhatsApp handles messages you send there
@@ -80,10 +81,17 @@ export default function PrivacyPolicyPage() {
 
       <h2>Cookies</h2>
       <p>
-        Google Tag Manager and Google Analytics may set cookies or similar
-        identifiers on your device. You can block or delete cookies in your
-        browser settings. The booking calendar may also set its own cookies
-        when it loads.
+        We use analytics cookies only if you accept them. Until you choose,
+        Google Tag Manager and Google Analytics do not load. If you accept,
+        they count page visits and button clicks. You can change your choice
+        at any time with Cookie settings in the footer. If you reject or
+        withdraw, analytics stops and we remove the cookies we set. We save
+        your choice in your browser for 12 months.
+      </p>
+      <p>
+        The booking calendar from Cal.com may set its own cookies when it
+        loads, and our cookie choice does not control them. You can also block
+        or delete cookies in your browser settings.
       </p>
 
       <h2>Your rights</h2>
