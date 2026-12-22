@@ -21,12 +21,12 @@ export default function Footer() {
           <div className="flex flex-col gap-3 min-w-0">
             <Link href="/" className="inline-flex self-start rounded-lg bg-white px-3 py-2">
               <Image
-                src="/logo.png"
+                src="/tulip-partners-logo.svg"
                 alt="Tulip Partners"
-                width={2172}
-                height={724}
+                width={930}
+                height={322}
                 sizes="120px"
-                className="h-9 w-auto mix-blend-multiply"
+                className="h-9 w-auto"
               />
             </Link>
             <p className="text-small text-brand-100">

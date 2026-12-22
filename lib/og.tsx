@@ -1,4 +1,5 @@
-﻿import { ImageResponse } from "next/og";
+import { ImageResponse } from "next/og";
+import { LOGO_REVERSED_DATA_URI } from "@/lib/logoData";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
@@ -28,19 +29,9 @@ export function renderOgImage({ label, title, footer }: OgParams): ImageResponse
           color: "#FAFAF9",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div
-            style={{
-              display: "flex",
-              width: 20,
-              height: 20,
-              borderRadius: 10,
-              background: "#1E7A55",
-            }}
-          />
-          <div style={{ display: "flex", fontSize: 34, color: "#FAFAF9" }}>
-            Tulip Partners
-          </div>
+        <div style={{ display: "flex", alignItems: "center" }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={LOGO_REVERSED_DATA_URI} alt="Tulip Partners" width={346} height={120} />
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>

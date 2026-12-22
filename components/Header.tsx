@@ -120,13 +120,13 @@ export default function Header() {
       <div className="max-w-content mx-auto flex items-center justify-between px-gutter py-4">
         <Link href="/" className="flex items-center" onClick={closeMobile}>
           <Image
-            src="/logo.png"
+            src="/tulip-partners-logo.svg"
             alt="Tulip Partners"
-            width={2172}
-            height={724}
+            width={930}
+            height={322}
             loading="eager"
             sizes="(min-width: 1024px) 144px, 120px"
-            className="h-10 w-auto lg:h-12 mix-blend-multiply"
+            className="h-10 w-auto lg:h-12"
           />
         </Link>
 

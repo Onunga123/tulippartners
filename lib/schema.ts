@@ -54,7 +54,7 @@ export function orgNode() {
     name: "Tulip Partners Limited",
     legalName: "Tulip Partners Limited",
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
+    logo: `${SITE_URL}/logo-512.png`,
     sameAs: SAME_AS,
     address: ADDRESS,
     contactPoint: {
@@ -214,7 +214,7 @@ export function localBusinessNode() {
     "@id": `${SITE_URL}/#localbusiness`,
     name: "Tulip Partners Limited",
     url: SITE_URL,
-    image: `${SITE_URL}/logo.png`,
+    image: `${SITE_URL}/logo-512.png`,
     parentOrganization: orgRef(),
     address: ADDRESS,
     areaServed: "Kenya",
