@@ -4,6 +4,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
+import TrackedLink from "@/components/TrackedLink";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
 const CONTACT_EMAIL =
@@ -39,14 +40,15 @@ export default function Footer() {
               <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-white flex min-h-[44px] items-center lg:min-h-8">
                 {CONTACT_EMAIL}
               </a>
-              <a
+              <TrackedLink
                 href={`https://wa.me/${WHATSAPP_NUMBER}`}
-                target="_blank"
-                rel="noopener noreferrer"
+                kind="whatsapp"
+                ctaLocation="footer"
+                external
                 className="hover:text-white flex min-h-[44px] items-center lg:min-h-8"
               >
                 WhatsApp us
-              </a>
+              </TrackedLink>
             </address>
           </div>
 
@@ -104,9 +106,15 @@ export default function Footer() {
               Get Started
             </span>
             <nav className="flex flex-col">
-              <Link href="/contact" className="text-small font-semibold text-white underline hover:text-brand-100 flex min-h-[44px] items-center lg:min-h-8">
+              <TrackedLink
+                href="/contact"
+                kind="cta"
+                ctaLocation="footer"
+                ctaLabel="Book a Free Briefing"
+                className="text-small font-semibold text-white underline hover:text-brand-100 flex min-h-[44px] items-center lg:min-h-8"
+              >
                 Book a Free Briefing
-              </Link>
+              </TrackedLink>
               <Link href="/workshops" className="text-small text-brand-100 hover:text-white flex min-h-[44px] items-center lg:min-h-8">
                 Workshops &amp; Sessions
               </Link>

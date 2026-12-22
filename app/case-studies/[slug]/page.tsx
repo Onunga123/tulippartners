@@ -5,6 +5,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import StatBlock from "@/components/StatBlock";
 import MdxBody from "@/components/MdxBody";
 import PrimaryCTA from "@/components/PrimaryCTA";
+import ScrollDepthTracker from "@/components/ScrollDepthTracker";
 import { buildMetadata } from "@/lib/seo";
 import { buildSchemaGraph, breadcrumb, articleNode } from "@/lib/schema";
 import {
@@ -66,6 +67,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Breadcrumbs items={crumbs} withSchema={false} />
+      <ScrollDepthTracker />
 
       <section className="w-full">
         <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter py-section-sm">

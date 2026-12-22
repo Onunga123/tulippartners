@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import MdxBody from "@/components/MdxBody";
 import PostCard from "@/components/PostCard";
 import PrimaryCTA from "@/components/PrimaryCTA";
+import ScrollDepthTracker from "@/components/ScrollDepthTracker";
 import { buildMetadata } from "@/lib/seo";
 import { buildSchemaGraph, breadcrumb, articleNode } from "@/lib/schema";
 import {
@@ -82,6 +83,7 @@ export default async function InsightPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Breadcrumbs items={crumbs} withSchema={false} />
+      <ScrollDepthTracker />
 
       <article>
         <header className="w-full">
