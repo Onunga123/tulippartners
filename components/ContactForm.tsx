@@ -6,6 +6,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { ChangeEvent, FormEvent } from "react";
+import Link from "next/link";
 import { track, ANALYTICS_EVENTS } from "@/lib/analytics";
 
 const CONTACT_ENDPOINT = "/api/contact";
@@ -366,6 +367,18 @@ export default function ContactForm({
       >
         {buttonLabel}
       </button>
+
+      <p className="text-small text-neutral-600">
+        We use your details only to reply to your enquiry. Read how we handle
+        them in our{" "}
+        <Link
+          href="/legal/privacy-policy"
+          className="font-semibold text-brand-600 underline"
+        >
+          Privacy Policy
+        </Link>
+        .
+      </p>
     </form>
   );
 }
